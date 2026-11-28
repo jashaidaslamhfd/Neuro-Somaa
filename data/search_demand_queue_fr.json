@@ -1,6 +1,6 @@
 {
   "source": "Evergreen science bank + Google Trends France + French science RSS (filtered)",
-  "mined_at": "2026-11-26T20:21:16.629489+00:00",
+  "mined_at": "2026-11-28T19:00:53.430070+00:00",
   "topics": [
     {
       "series_number": "TREND-1",
@@ -13,7 +13,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 25,
-      "fetched_at": "2026-11-26T20:21:16.629514+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430103+00:00"
     },
     {
       "series_number": "TREND-3",
@@ -26,7 +26,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-11-26T20:21:16.629549+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430138+00:00"
     },
     {
       "series_number": "TREND-4",
@@ -39,7 +39,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-11-26T20:21:16.629566+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430155+00:00"
     },
     {
       "series_number": "TREND-5",
@@ -52,7 +52,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-11-26T20:21:16.629585+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430174+00:00"
     },
     {
       "series_number": "TREND-6",
@@ -65,7 +65,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-11-26T20:21:16.629611+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430193+00:00"
     },
     {
       "series_number": "TREND-7",
@@ -78,7 +78,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-11-26T20:21:16.629640+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430210+00:00"
     },
     {
       "series_number": "TREND-9",
@@ -91,7 +91,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-11-26T20:21:16.629675+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430244+00:00"
     },
     {
       "series_number": "TREND-10",
@@ -104,7 +104,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629692+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430260+00:00"
     },
     {
       "series_number": "TREND-11",
@@ -117,7 +117,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629707+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430276+00:00"
     },
     {
       "series_number": "TREND-12",
@@ -130,7 +130,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629722+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430292+00:00"
     },
     {
       "series_number": "TREND-13",
@@ -143,7 +143,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629739+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430309+00:00"
     },
     {
       "series_number": "TREND-15",
@@ -156,7 +156,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629769+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430341+00:00"
     },
     {
       "series_number": "TREND-16",
@@ -169,7 +169,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629785+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430358+00:00"
     },
     {
       "series_number": "TREND-17",
@@ -182,7 +182,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629804+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430376+00:00"
     },
     {
       "series_number": "TREND-18",
@@ -195,7 +195,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629824+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430397+00:00"
     },
     {
       "series_number": "TREND-19",
@@ -208,7 +208,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629841+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430413+00:00"
     },
     {
       "series_number": "TREND-20",
@@ -221,7 +221,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629859+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430432+00:00"
     },
     {
       "series_number": "TREND-21",
@@ -234,7 +234,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629876+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430450+00:00"
     },
     {
       "series_number": "TREND-22",
@@ -247,7 +247,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629893+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430469+00:00"
     },
     {
       "series_number": "TREND-24",
@@ -260,77 +260,113 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-26T20:21:16.629928+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430503+00:00"
     },
     {
       "series_number": "TREND-33",
-      "series_title": "Les télescopes spatiaux Euclid et James",
-      "topic": "Les télescopes spatiaux Euclid et James",
-      "question_phrase": "Les télescopes spatiaux Euclid et James",
-      "angle": "Les télescopes spatiaux Euclid et James",
-      "thumbnail_text": "Les télescopes spatiaux Euclid et James",
-      "demand_note": "futura_sciences | 2026-11-25T20:02:29+00:00",
-      "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/sciences/actualites/astronomie-telescopes-spatiaux-euclid-james-webb-decouvrent-monstre-cosmique-bouscule-theories-trous-noirs-139633/#xtor%3DRSS-8",
-      "trend_score": 7,
-      "fetched_at": "2026-11-26T20:21:16.630069+00:00"
+      "series_title": "Attention aux fausses publicités générées par intelligence artificielle pendant le Black F",
+      "topic": "Attention aux fausses publicités générées par intelligence artificielle pendant le Black Friday",
+      "question_phrase": "Attention aux fausses publicités générées par intelligence artificielle pendant le Black Friday",
+      "angle": "Attention aux fausses publicités générées par intelligence artificielle pendant le Black Friday",
+      "thumbnail_text": "Attention aux fausses publicités générées par intelligence artificiell",
+      "demand_note": "google_news_fr | 2026-11-28T06:55:38+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVDJJR3FmYWNIQTlKOFRHc1pfWnZtVXJiZmlXREgyaFBoTTc2YXMxOTB0T1k5WGh4R05YanRoWlphOWVQb3VaU2NOU0dvOFl5b3ZxdGxVWG1ONkV1UjJvZkhQMUNSUHg5Rm80Nno2MEVQdTFvTVgwZEJjRUhOR05Gczh4bmRMZVJyRmphOUlvQ0xQQTVzdGlsYm9Yd1kxWGFjd0tKZnYzdGVkRU5iaDIzUGdpaHZ6RlFqWDk2Z3RfRk9tTThzbmVsWTlJYXFKa0JLbXZ5amZNTGdYMXRwa2lCRkhVTm9mZmstWnVDWVpzdUFZd1BtZWJyNEFaRjJzQQ?oc=5",
+      "trend_score": 9,
+      "fetched_at": "2026-11-28T19:00:53.430658+00:00"
     },
     {
       "series_number": "TREND-34",
-      "series_title": "Les réseaux sociaux, meilleurs alliés des fabricants de tabac",
-      "topic": "Les réseaux sociaux, meilleurs alliés des fabricants de tabac",
-      "question_phrase": "Les réseaux sociaux, meilleurs alliés des fabricants de tabac",
-      "angle": "Les réseaux sociaux, meilleurs alliés des fabricants de tabac",
-      "thumbnail_text": "Les réseaux sociaux, meilleurs alliés des fabricants de tabac",
-      "demand_note": "futura_sciences | 2026-11-25T17:27:00+00:00",
-      "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/sante/actualites/tabac-reseaux-sociaux-meilleurs-allies-fabricants-tabac-139596/#xtor%3DRSS-8",
-      "trend_score": 7,
-      "fetched_at": "2026-11-26T20:21:16.630087+00:00"
+      "series_title": "Comment les plateformes de streaming luttent contre la vague des chansons générées par int",
+      "topic": "Comment les plateformes de streaming luttent contre la vague des chansons générées par intelligence artificielle",
+      "question_phrase": "Comment les plateformes de streaming luttent contre la vague des chansons générées par intelligence artificielle",
+      "angle": "Comment les plateformes de streaming luttent contre la vague des chansons générées par intelligence artificielle",
+      "thumbnail_text": "Comment les plateformes de streaming luttent contre la vague des chans",
+      "demand_note": "google_news_fr | 2026-11-27T06:26:44+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdjY2MzItZ2toU1VfbmFwZ2l5U3U4Zk5EdDVOazNuTlFaOE4tQU9FdDNsZ1hfZGY0bUUwUXpPR2RTZ3UzVWxVUmEtMjNQZWxad2RrdzZrbE9xQlc2U0I5THMzdXNSblI4cE80XzN3aHp1TW8yZGZGa0E3aVd0cmdBb0JPdnRxUndjdEV5UFcxdFBPWE9QZUJTVkdiODE2RDMyUGFNUkxWUnBvclRJb3JELXhwR0dINkFsWDF4WlRFOXk3eklHS2xxOTZJWi1DT1EwcnQ4bnlFS1NaWFVRcWdJZlVNeFlHZEFIMzFCQmFwUWo1bUlsUjJYYWlHVjU2bFFzNTIzMjNJN1RvVEdZdlZJU1ZvQjlmZw?oc=5",
+      "trend_score": 9,
+      "fetched_at": "2026-11-28T19:00:53.430686+00:00"
     },
     {
       "series_number": "TREND-35",
-      "series_title": "Décrivez le logiciel dont vous rêvez, puis installez",
-      "topic": "Décrivez le logiciel dont vous rêvez, puis installez",
-      "question_phrase": "Décrivez le logiciel dont vous rêvez, puis installez",
-      "angle": "Décrivez le logiciel dont vous rêvez, puis installez",
-      "thumbnail_text": "Décrivez le logiciel dont vous rêvez, puis installez",
-      "demand_note": "futura_sciences | 2026-11-25T16:31:38+00:00",
+      "series_title": "Des ingénieurs appuient une pointe de diamant sur un métal qui résiste à plus de 2 600 °C",
+      "topic": "Des ingénieurs appuient une pointe de diamant sur un métal qui résiste à plus de 2 600 °C",
+      "question_phrase": "Des ingénieurs appuient une pointe de diamant sur un métal qui résiste à plus de 2 600 °C",
+      "angle": "Des ingénieurs appuient une pointe de diamant sur un métal qui résiste à plus de 2 600 °C",
+      "thumbnail_text": "Des ingénieurs appuient une pointe de diamant sur un métal qui résiste",
+      "demand_note": "futura_sciences | 2026-11-28T11:16:06+00:00",
       "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/tech/actualites/claude-decrivez-logiciel-vous-revez-puis-installez-anthropic-vient-franchir-nouvelle-etape-claude-139641/#xtor%3DRSS-8",
-      "trend_score": 7,
-      "fetched_at": "2026-11-26T20:21:16.630103+00:00"
+      "source_url": "https://www.futura-sciences.com/sciences/actualites/physique-ingenieurs-appuient-pointe-diamant-metal-resiste-plus-2-600-c-ils-decouvrent-modifier-cristaux-temperature-ambiante-139629/#xtor%3DRSS-8",
+      "trend_score": 9,
+      "fetched_at": "2026-11-28T19:00:53.430709+00:00"
     },
     {
       "series_number": "TREND-36",
-      "series_title": "Robot pâtissier, blender et hachoir",
-      "topic": "Robot pâtissier, blender et hachoir",
-      "question_phrase": "Robot pâtissier, blender et hachoir",
-      "angle": "Robot pâtissier, blender et hachoir",
-      "thumbnail_text": "Robot pâtissier, blender et hachoir",
-      "demand_note": "futura_sciences | 2026-11-25T13:00:00+00:00",
+      "series_title": "Sous un désert, la Chine aurait mis la main sur un trésor qui pourrait bouleverser la cour",
+      "topic": "Sous un désert, la Chine aurait mis la main sur un trésor qui pourrait bouleverser la course mondiale au nucléaire",
+      "question_phrase": "Sous un désert, la Chine aurait mis la main sur un trésor qui pourrait bouleverser la course mondiale au nucléaire",
+      "angle": "Sous un désert, la Chine aurait mis la main sur un trésor qui pourrait bouleverser la course mondiale au nucléaire",
+      "thumbnail_text": "Sous un désert, la Chine aurait mis la main sur un trésor qui pourrait",
+      "demand_note": "futura_sciences | 2026-11-28T07:00:00+00:00",
       "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/conso/bons-plans/guides-petit-electromenager-robot-patissier-blender-hachoir-vevor-brade-son-appareil-multifonction-quelques-jours-black-friday-11950/#xtor%3DRSS-8",
-      "trend_score": 7,
-      "fetched_at": "2026-11-26T20:21:16.630117+00:00"
+      "source_url": "https://www.futura-sciences.com/planete/actualites/geologie-sous-desert-chine-aurait-mis-main-tresor-pourrait-course-mondiale-nucleaire-g6r7-139696/#xtor%3DRSS-8",
+      "trend_score": 9,
+      "fetched_at": "2026-11-28T19:00:53.430736+00:00"
     },
     {
       "series_number": "TREND-37",
-      "series_title": "Écran 16 pouces, SSD de 512 Go",
-      "topic": "Écran 16 pouces, SSD de 512 Go",
-      "question_phrase": "Écran 16 pouces, SSD de 512 Go",
-      "angle": "Écran 16 pouces, SSD de 512 Go",
-      "thumbnail_text": "Écran 16 pouces, SSD de 512 Go",
-      "demand_note": "futura_sciences | 2026-11-25T11:00:00+00:00",
+      "series_title": "Dalle Mini LED 65 pouces, processeur IA 4K et Motion Xcelerator",
+      "topic": "Dalle Mini LED 65 pouces, processeur IA 4K et Motion Xcelerator",
+      "question_phrase": "Dalle Mini LED 65 pouces, processeur IA 4K et Motion Xcelerator",
+      "angle": "Dalle Mini LED 65 pouces, processeur IA 4K et Motion Xcelerator",
+      "thumbnail_text": "Dalle Mini LED 65 pouces, processeur IA 4K et Motion Xcelerator",
+      "demand_note": "futura_sciences | 2026-11-28T06:00:03+00:00",
       "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/conso/bons-plans/guides-pc-tablettes-ecran-16-pouces-ssd-512-go-cdiscount-casse-prix-ce-pc-hp-black-friday-11948/#xtor%3DRSS-8",
+      "source_url": "https://www.futura-sciences.com/conso/bons-plans/guides-tv-son-dalle-mini-led-65-pouces-processeur-ia-4k-motion-xcelerator-televiseur-samsung-neo-qled-qn70h-2026-chute-649-chez-amazon-12011/#xtor%3DRSS-8",
+      "trend_score": 9,
+      "fetched_at": "2026-11-28T19:00:53.430755+00:00"
+    },
+    {
+      "series_number": "TREND-38",
+      "series_title": "Intelligence artificielle en santé. Futur de nos cerveaux",
+      "topic": "Intelligence artificielle en santé. Futur de nos cerveaux",
+      "question_phrase": "Intelligence artificielle en santé. Futur de nos cerveaux",
+      "angle": "Intelligence artificielle en santé. Futur de nos cerveaux",
+      "thumbnail_text": "Intelligence artificielle en santé. Futur de nos cerveaux",
+      "demand_note": "google_news_fr | 2026-11-24T08:00:00+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUV4UEppS1dWOV9KZkw0M0F5RWFfM05uZFNJcGtzX0Jtekx4ZWZMdGNVNWEwV2MzSXhLb2hPakpUenpxTVZiSGUxT0NQakIyZjZORHN4cDVTcVQtZF9lb21uTzVFOUJjWGxqRUFYRWZtUnp0NnJUMW1CMU1vTy0zLVhCQUlKaDVILWk4WFVrQzcyaGRxZEdEOTZHcjNVcWNwS0ZuZ21NSFhmaGVMRDI2TzZR?oc=5",
       "trend_score": 7,
-      "fetched_at": "2026-11-26T20:21:16.630131+00:00"
+      "fetched_at": "2026-11-28T19:00:53.430773+00:00"
+    },
+    {
+      "series_number": "TREND-39",
+      "series_title": "Écran 144 Hz, Core i5",
+      "topic": "Écran 144 Hz, Core i5",
+      "question_phrase": "Écran 144 Hz, Core i5",
+      "angle": "Écran 144 Hz, Core i5",
+      "thumbnail_text": "Écran 144 Hz, Core i5",
+      "demand_note": "futura_sciences | 2026-11-27T14:30:05+00:00",
+      "source": "futura_sciences",
+      "source_url": "https://www.futura-sciences.com/conso/bons-plans/guides-pc-tablettes-ecran-144-hz-core-i5-14500hx-rtx-3050-pc-portable-gamer-hp-victus-15-offre-400-reduction-black-friday-11999/#xtor%3DRSS-8",
+      "trend_score": 7,
+      "fetched_at": "2026-11-28T19:00:53.430786+00:00"
+    },
+    {
+      "series_number": "TREND-40",
+      "series_title": "Écran Liquid Retina 11 pouces, puce A16 Bionic et 128 Go",
+      "topic": "Écran Liquid Retina 11 pouces, puce A16 Bionic et 128 Go",
+      "question_phrase": "Écran Liquid Retina 11 pouces, puce A16 Bionic et 128 Go",
+      "angle": "Écran Liquid Retina 11 pouces, puce A16 Bionic et 128 Go",
+      "thumbnail_text": "Écran Liquid Retina 11 pouces, puce A16 Bionic et 128 Go",
+      "demand_note": "futura_sciences | 2026-11-27T14:15:05+00:00",
+      "source": "futura_sciences",
+      "source_url": "https://www.futura-sciences.com/conso/bons-plans/guides-pc-tablettes-ecran-liquid-retina-11-pouces-puce-a16-bionic-128-go-apple-ipad-2025-affiche-240-remise-chez-carrefour-12001/#xtor%3DRSS-8",
+      "trend_score": 7,
+      "fetched_at": "2026-11-28T19:00:53.430803+00:00"
     }
   ],
-  "source_errors": [
-    "google_news_fr: HTTP Error 503: Service Unavailable",
-    "inserm: HTTP Error 415: Unsupported Media Type"
-  ],
-  "filtered_at": "2026-11-26T20:21:16.718245+00:00"
+  "source_errors": [],
+  "filtered_at": "2026-11-28T19:00:53.514377+00:00"
 }

@@ -7214,5 +7214,44 @@
     "analytics_fetched_at": "2026-11-27T08:24:43.185247+00:00",
     "analytics_via": "data_api",
     "posted_at": "2026-11-26T21:28:49.918830+00:00"
+  },
+  {
+    "created_at": "2026-11-28T19:02:02.411572+00:00",
+    "topic": "Attention aux fausses publicités générées par intelligence artificielle pendant le Black Friday",
+    "title": "Attention aux fausses publicités générées par ?",
+    "duration": 20.0,
+    "hook_score": 95,
+    "quality_score": 90,
+    "growth_optimized": true,
+    "video_path": "output/neuro_somaa_fr.mp4",
+    "audio_segments": 8,
+    "clip_hashes": [
+      "664abb52c52a740f8cad273e09c26a7d7f0b9aecfa74bf7dd4f02522a9738e87",
+      "1a5265755e76f93264393ae45d92e81c8674783c73ce7a02399a51ddb28aafc5",
+      "186927ed1880257bccbce70c3bbb447b91b34710bcb339e5d26f2a0c71cf3253",
+      "74b79011a49005c5f0bf62e124a5f3f0ba184ff386112be18a8ee3bd191d93ac",
+      "827cacf3fc14fc4d50353a64eee1166c6cdd1c344a4eab74189162476f3d1ec0",
+      "b1f99faca45806579daa3ad2f948392c6b892b299edd5ee9013c30daa2e37f2a",
+      "89c763de1542fc5440131f1dbf2fae3f1a12d0ec4dc87a0ff3862f4cc564d09c",
+      "64137029c4e624fd702a9a5338afa78c6ee319f6a163b8cdf95950db4fa2df0a"
+    ],
+    "visual_providers": [
+      "ai_editorial",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion",
+      "pexels_clip",
+      "procedural_motion"
+    ],
+    "thumbnail_path": "output/thumbnail.jpg",
+    "fingerprint": "6dcb9e49785b9b20da1f949c8cc38ab086b9ff4d235469fdeaa7078362875c7f",
+    "status": "uploaded",
+    "youtube_video_id": "AQcp9N-vqKU",
+    "url": "https://youtu.be/AQcp9N-vqKU",
+    "thumbnail_status": "uploaded",
+    "facebook_success": false,
+    "facebook_note": "Dry run, render only, or Meta credentials not configured"
   }
 ]

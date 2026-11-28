@@ -979,10 +979,22 @@
       "status": "uploaded",
       "url": "https://youtu.be/K3SGq83C1bM",
       "tempo": "MYSTERY_BUILD"
+    },
+    {
+      "cycle": 77,
+      "timestamp": "2026-11-28T19:02:09.062808+00:00",
+      "title": "Attention aux fausses publicités générées par ?",
+      "topic": "Attention aux fausses publicités générées par intelligence artificielle pendant le Black Friday",
+      "duration": 20.0,
+      "hook_score": 95,
+      "quality_score": 90,
+      "status": "uploaded",
+      "url": "https://youtu.be/AQcp9N-vqKU",
+      "tempo": "MYSTERY_BUILD"
     }
   ],
-  "total_cycles": 76,
-  "last_cycle_at": "2026-11-26T20:22:26.727004+00:00",
+  "total_cycles": 77,
+  "last_cycle_at": "2026-11-28T19:02:09.062837+00:00",
   "reference_hooks": [
     "Ton téléphone vibre dans le vide ?",
     "Pourquoi oublie-t-on nos rêves ?",
