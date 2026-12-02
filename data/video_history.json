@@ -7264,5 +7264,44 @@
     "analytics_fetched_at": "2026-12-02T02:18:56.351461+00:00",
     "analytics_via": "data_api",
     "posted_at": "2026-11-28T19:58:37.674624+00:00"
+  },
+  {
+    "created_at": "2026-12-02T09:15:58.150080+00:00",
+    "topic": "La drogue du XXIᵉ siècle? Le « scrolling », ce mécanisme conçu pour capter l’attention sur les réseaux sociaux",
+    "title": "Pourquoi ton cerveau réagit comme ça ?",
+    "duration": 20.001,
+    "hook_score": 100,
+    "quality_score": 90,
+    "growth_optimized": true,
+    "video_path": "output/neuro_somaa_fr.mp4",
+    "audio_segments": 8,
+    "clip_hashes": [
+      "347d55d939dbd88842fc9873514d43c6e681ce3320e3bd11e3ae48e4798eb1fe",
+      "cd1604a6d60cd38c7f6d39b70a90db0139b1c9d6d14160e24beeca7948149752",
+      "96986d3f6abafa37836696717b459cc2ec622ad1ac342e7feb37de38671468ad",
+      "1582ab34647001500b95215eaf1f9d6668e1533390b41ea57967bde768d255ff",
+      "3a4fb0bdb96c0d9b753d53f95e4b4dd7387b004e9869e7a8939cc4ef0162e525",
+      "a6d004dfa7587129d38b3ea8d3a6c477ee1f8b52ce59711a249e882152962172",
+      "2c0a6042965e0daeeb8ade2590304e747404b12c06ba372f91d0597fafe92bd7",
+      "e4a2e2d8e548e1f5468e35197705f3b84506cddbea95784df2f27f9e2bf34b66"
+    ],
+    "visual_providers": [
+      "ai_editorial",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion"
+    ],
+    "thumbnail_path": "output/thumbnail.jpg",
+    "fingerprint": "ab640eb477b9a6ea16427230a9105a8429a57516c283b3d944c663698ef32e4f",
+    "status": "uploaded",
+    "youtube_video_id": "HYQT9uPpzHA",
+    "url": "https://youtu.be/HYQT9uPpzHA",
+    "thumbnail_status": "uploaded",
+    "facebook_success": false,
+    "facebook_note": "Dry run, render only, or Meta credentials not configured"
   }
 ]

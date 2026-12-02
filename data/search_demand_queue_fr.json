@@ -1,6 +1,6 @@
 {
   "source": "Evergreen science bank + Google Trends France + French science RSS (filtered)",
-  "mined_at": "2026-11-28T19:00:53.430070+00:00",
+  "mined_at": "2026-12-02T09:14:39.051048+00:00",
   "topics": [
     {
       "series_number": "TREND-1",
@@ -13,7 +13,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 25,
-      "fetched_at": "2026-11-28T19:00:53.430103+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051075+00:00"
     },
     {
       "series_number": "TREND-3",
@@ -26,7 +26,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-11-28T19:00:53.430138+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051109+00:00"
     },
     {
       "series_number": "TREND-4",
@@ -39,7 +39,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-11-28T19:00:53.430155+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051126+00:00"
     },
     {
       "series_number": "TREND-5",
@@ -52,7 +52,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-11-28T19:00:53.430174+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051145+00:00"
     },
     {
       "series_number": "TREND-6",
@@ -65,7 +65,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-11-28T19:00:53.430193+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051164+00:00"
     },
     {
       "series_number": "TREND-7",
@@ -78,7 +78,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-11-28T19:00:53.430210+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051181+00:00"
     },
     {
       "series_number": "TREND-9",
@@ -91,7 +91,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-11-28T19:00:53.430244+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051214+00:00"
     },
     {
       "series_number": "TREND-10",
@@ -104,7 +104,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430260+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051231+00:00"
     },
     {
       "series_number": "TREND-11",
@@ -117,7 +117,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430276+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051246+00:00"
     },
     {
       "series_number": "TREND-12",
@@ -130,7 +130,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430292+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051261+00:00"
     },
     {
       "series_number": "TREND-13",
@@ -143,7 +143,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430309+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051279+00:00"
     },
     {
       "series_number": "TREND-15",
@@ -156,7 +156,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430341+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051309+00:00"
     },
     {
       "series_number": "TREND-16",
@@ -169,7 +169,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430358+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051326+00:00"
     },
     {
       "series_number": "TREND-17",
@@ -182,7 +182,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430376+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051345+00:00"
     },
     {
       "series_number": "TREND-18",
@@ -195,7 +195,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430397+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051367+00:00"
     },
     {
       "series_number": "TREND-19",
@@ -208,7 +208,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430413+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051383+00:00"
     },
     {
       "series_number": "TREND-20",
@@ -221,7 +221,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430432+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051402+00:00"
     },
     {
       "series_number": "TREND-21",
@@ -234,7 +234,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430450+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051419+00:00"
     },
     {
       "series_number": "TREND-22",
@@ -247,7 +247,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430469+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051437+00:00"
     },
     {
       "series_number": "TREND-24",
@@ -260,113 +260,113 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-11-28T19:00:53.430503+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051473+00:00"
     },
     {
       "series_number": "TREND-33",
-      "series_title": "Attention aux fausses publicités générées par intelligence artificielle pendant le Black F",
-      "topic": "Attention aux fausses publicités générées par intelligence artificielle pendant le Black Friday",
-      "question_phrase": "Attention aux fausses publicités générées par intelligence artificielle pendant le Black Friday",
-      "angle": "Attention aux fausses publicités générées par intelligence artificielle pendant le Black Friday",
-      "thumbnail_text": "Attention aux fausses publicités générées par intelligence artificiell",
-      "demand_note": "google_news_fr | 2026-11-28T06:55:38+00:00",
+      "series_title": "La drogue du XXIᵉ siècle ? Le « scrolling », ce mécanisme conçu pour capter l’attention su",
+      "topic": "La drogue du XXIᵉ siècle ? Le « scrolling », ce mécanisme conçu pour capter l’attention sur les réseaux sociaux",
+      "question_phrase": "La drogue du XXIᵉ siècle ? Le « scrolling », ce mécanisme conçu pour capter l’attention sur les réseaux sociaux",
+      "angle": "La drogue du XXIᵉ siècle ? Le « scrolling », ce mécanisme conçu pour capter l’attention sur les réseaux sociaux",
+      "thumbnail_text": "La drogue du XXIᵉ siècle ? Le « scrolling », ce mécanisme conçu pour c",
+      "demand_note": "google_news_fr | 2026-12-02T07:26:28+00:00",
       "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVDJJR3FmYWNIQTlKOFRHc1pfWnZtVXJiZmlXREgyaFBoTTc2YXMxOTB0T1k5WGh4R05YanRoWlphOWVQb3VaU2NOU0dvOFl5b3ZxdGxVWG1ONkV1UjJvZkhQMUNSUHg5Rm80Nno2MEVQdTFvTVgwZEJjRUhOR05Gczh4bmRMZVJyRmphOUlvQ0xQQTVzdGlsYm9Yd1kxWGFjd0tKZnYzdGVkRU5iaDIzUGdpaHZ6RlFqWDk2Z3RfRk9tTThzbmVsWTlJYXFKa0JLbXZ5amZNTGdYMXRwa2lCRkhVTm9mZmstWnVDWVpzdUFZd1BtZWJyNEFaRjJzQQ?oc=5",
-      "trend_score": 9,
-      "fetched_at": "2026-11-28T19:00:53.430658+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOcGt5X1JIVTB3ZVBSYk1Zakwzbkl4SzRBSEtsM3ZvVFVtVHdCaFVIVWZoNWRkZjV2YV9HSWRtV1BwSEdTbVcxdXhFa2RQLTRQNlZxMzJBTno4SWF0OXBDdU5ZcV9kMS0yaV83dm0tNFowNnVJVE9raWRFR3RKSFd3WVZteGYzazhySDdsQ1dGQkExWUFJb3hpdWVlaDdYTFNPeTRPVGFlbEFwVldUMGtPNGRiNllOcVlFTE5kZFlacER1VTRNRlpEWllsa3d4RHo4U2g2b2RObExwVlMyelNvV3V0QVNhdXU4Z3ZCaWJhTzRlRF9zc2hnczk2SnpSbzVTb3pDVGc2RUhVeFdHYzdyQXlFZjRqaHhLNnc?oc=5",
+      "trend_score": 11,
+      "fetched_at": "2026-12-02T09:14:39.051642+00:00"
     },
     {
       "series_number": "TREND-34",
-      "series_title": "Comment les plateformes de streaming luttent contre la vague des chansons générées par int",
-      "topic": "Comment les plateformes de streaming luttent contre la vague des chansons générées par intelligence artificielle",
-      "question_phrase": "Comment les plateformes de streaming luttent contre la vague des chansons générées par intelligence artificielle",
-      "angle": "Comment les plateformes de streaming luttent contre la vague des chansons générées par intelligence artificielle",
-      "thumbnail_text": "Comment les plateformes de streaming luttent contre la vague des chans",
-      "demand_note": "google_news_fr | 2026-11-27T06:26:44+00:00",
+      "series_title": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’avis de six journali",
+      "topic": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’avis de six journalistes spécialisés",
+      "question_phrase": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’avis de six journalistes spécialisés",
+      "angle": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’avis de six journalistes spécialisés",
+      "thumbnail_text": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’",
+      "demand_note": "google_news_fr | 2026-11-30T06:00:10+00:00",
       "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdjY2MzItZ2toU1VfbmFwZ2l5U3U4Zk5EdDVOazNuTlFaOE4tQU9FdDNsZ1hfZGY0bUUwUXpPR2RTZ3UzVWxVUmEtMjNQZWxad2RrdzZrbE9xQlc2U0I5THMzdXNSblI4cE80XzN3aHp1TW8yZGZGa0E3aVd0cmdBb0JPdnRxUndjdEV5UFcxdFBPWE9QZUJTVkdiODE2RDMyUGFNUkxWUnBvclRJb3JELXhwR0dINkFsWDF4WlRFOXk3eklHS2xxOTZJWi1DT1EwcnQ4bnlFS1NaWFVRcWdJZlVNeFlHZEFIMzFCQmFwUWo1bUlsUjJYYWlHVjU2bFFzNTIzMjNJN1RvVEdZdlZJU1ZvQjlmZw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZl8tQmlIV20ydE83eXIwMGVOb3RUbnZMNmhpTkZVajE2c1lEVTlyZDlKSE9HcEYwaDZEck1zN3Zwdk0tT2p2dk5UakVvS2RxdTluaVlOVGQyZzZyd1phR3h2MEk5Q0xwOENfc1h2elRrZFNGeTZrSTJNUHVtWTBJV283LXlVcWF0ZDJlVzBtWHQ0Q0RXT05HN1NhaDQ1Zw?oc=5",
       "trend_score": 9,
-      "fetched_at": "2026-11-28T19:00:53.430686+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051670+00:00"
     },
     {
       "series_number": "TREND-35",
-      "series_title": "Des ingénieurs appuient une pointe de diamant sur un métal qui résiste à plus de 2 600 °C",
-      "topic": "Des ingénieurs appuient une pointe de diamant sur un métal qui résiste à plus de 2 600 °C",
-      "question_phrase": "Des ingénieurs appuient une pointe de diamant sur un métal qui résiste à plus de 2 600 °C",
-      "angle": "Des ingénieurs appuient une pointe de diamant sur un métal qui résiste à plus de 2 600 °C",
-      "thumbnail_text": "Des ingénieurs appuient une pointe de diamant sur un métal qui résiste",
-      "demand_note": "futura_sciences | 2026-11-28T11:16:06+00:00",
-      "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/sciences/actualites/physique-ingenieurs-appuient-pointe-diamant-metal-resiste-plus-2-600-c-ils-decouvrent-modifier-cristaux-temperature-ambiante-139629/#xtor%3DRSS-8",
+      "series_title": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l'intelligence ar",
+      "topic": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l'intelligence artificielle en orbite",
+      "question_phrase": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l'intelligence artificielle en orbite",
+      "angle": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l'intelligence artificielle en orbite",
+      "thumbnail_text": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine ",
+      "demand_note": "google_news_fr | 2026-12-02T06:31:35+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOaVA2Q29pU2g0LVVmNFNjYjMzUkVPMndJS1Z5MzJ4XzZDazlTTThhQi1KSGtOTVpSbkdlMHhnWVF5RS1kc3dhVVBUYjBUWW9RZkRLVGN0elJwSEp0aTk5dXN3NFZQWEMweGxHWGJVcVFrUFA3a0lENTFJSk5lM2xXRHkwdTlMei1VZ1VCaGRONHFqMTlLZEtSX1VnTmo2elM3X1EtOURwdUlVX1oxZ2NOdkhFRGt1Vi15aWZIY0JFUE9tbFhRek9BRnlYRm14VXBodjd2b3FqMk5Gb1l3b1AyVFhKdWFUQnJGbHdqY1p0X1dnRE91clJKZzNsZG9XVTZRUm9LcFFteFgtRG4tU2FVeExXOERKbGvSAZwCQVVfeXFMUDJwaG9tbUhYNndlNFlQeUZiVFJUck1jY3dzM3l1ZjdScDVvMXpReklrWUl2SnFhZi02WTRubVJVaW1OQjlORXNjbUI3NnZSMUoxb2JQdEhNTGhtOWxkOUhSZXpza3BvOFlLc1JNSzRwYzAtWWhaVXptdDZrQzE4S08wb2xacDZlblkwYVZ0dEtaR3JwY1ExeTdfMzBGNm9MUmpKbjNhYjlwWmk2eXhqb0picmF5OGUzMGtnZjVEZ0Z2X05YMWhnQ2ZDbldOa1JoNEgxV2xfM0RScGVXdDRGYjV5VkU1TnJ4cGhWUzZGR1h4UWdXTWFOSk1MRW1IWjlGYUkzOExrT0twenFGVTNTbzNGSU8wQXhfZVNZY1g?oc=5",
       "trend_score": 9,
-      "fetched_at": "2026-11-28T19:00:53.430709+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051696+00:00"
     },
     {
       "series_number": "TREND-36",
-      "series_title": "Sous un désert, la Chine aurait mis la main sur un trésor qui pourrait bouleverser la cour",
-      "topic": "Sous un désert, la Chine aurait mis la main sur un trésor qui pourrait bouleverser la course mondiale au nucléaire",
-      "question_phrase": "Sous un désert, la Chine aurait mis la main sur un trésor qui pourrait bouleverser la course mondiale au nucléaire",
-      "angle": "Sous un désert, la Chine aurait mis la main sur un trésor qui pourrait bouleverser la course mondiale au nucléaire",
-      "thumbnail_text": "Sous un désert, la Chine aurait mis la main sur un trésor qui pourrait",
-      "demand_note": "futura_sciences | 2026-11-28T07:00:00+00:00",
-      "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/planete/actualites/geologie-sous-desert-chine-aurait-mis-main-tresor-pourrait-course-mondiale-nucleaire-g6r7-139696/#xtor%3DRSS-8",
+      "series_title": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l’intelligence ar",
+      "topic": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l’intelligence artificielle orbitale",
+      "question_phrase": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l’intelligence artificielle orbitale",
+      "angle": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l’intelligence artificielle orbitale",
+      "thumbnail_text": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine ",
+      "demand_note": "google_news_fr | 2026-12-02T06:37:57+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV3JrR2g0eXM5MXR1Wi1UR1QtcV9POXBhQ2xZblFUU2ZyUkJfSHNZRkEyM2hITzJCZFNROU1PcjQwdVY3ZG1JSjJ3LUpZT0EwWEdSMzdUZWFsOHBrMF80Yk9KY2ZDQW0xVUwwU0F4aE1UTHNoeHpydlZ2eHNXRGhvLXdJUG42R1pRMXpTTnk3Rk83YTl6SGFyTzdxQWVyelFkSzBQUlZpVWpkLThNSTFlM3haLXl0bGYzRTktX0hoTXgwN3p4RGxJcW5ROUltYXlWdWtnWlVJNmtjWnRzeVZNM2ZLU0xCVnZrZWpMb2pwVHM1QQ?oc=5",
       "trend_score": 9,
-      "fetched_at": "2026-11-28T19:00:53.430736+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051727+00:00"
     },
     {
       "series_number": "TREND-37",
-      "series_title": "Dalle Mini LED 65 pouces, processeur IA 4K et Motion Xcelerator",
-      "topic": "Dalle Mini LED 65 pouces, processeur IA 4K et Motion Xcelerator",
-      "question_phrase": "Dalle Mini LED 65 pouces, processeur IA 4K et Motion Xcelerator",
-      "angle": "Dalle Mini LED 65 pouces, processeur IA 4K et Motion Xcelerator",
-      "thumbnail_text": "Dalle Mini LED 65 pouces, processeur IA 4K et Motion Xcelerator",
-      "demand_note": "futura_sciences | 2026-11-28T06:00:03+00:00",
-      "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/conso/bons-plans/guides-tv-son-dalle-mini-led-65-pouces-processeur-ia-4k-motion-xcelerator-televiseur-samsung-neo-qled-qn70h-2026-chute-649-chez-amazon-12011/#xtor%3DRSS-8",
+      "series_title": "L’intelligence artificielle va‑t‑elle vraiment changer tous les métiers ? À Châteaubriant,",
+      "topic": "L’intelligence artificielle va‑t‑elle vraiment changer tous les métiers ? À Châteaubriant, des lycéens s’y préparent déjà",
+      "question_phrase": "L’intelligence artificielle va‑t‑elle vraiment changer tous les métiers ? À Châteaubriant, des lycéens s’y préparent déjà",
+      "angle": "L’intelligence artificielle va‑t‑elle vraiment changer tous les métiers ? À Châteaubriant, des lycéens s’y préparent déjà",
+      "thumbnail_text": "L’intelligence artificielle va‑t‑elle vraiment changer tous les métier",
+      "demand_note": "google_news_fr | 2026-11-30T19:05:05+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQNkpORzVlVl9Cd2RUS29lZ3k4WWpYME10ZUcxbml2WWZnZkpSOG1mUDc2dHMxOTZyQzExRERYWTk2YVJCYzV4YjJQeDQ5MzNyU2RtUldGd3JETzV2ejh2NjA5Mm9jUldwUHRYWDd2NlpYRWlhQnhCY2pVZEdNS2wwa0FRZ1dOT2VUazctTGtaejhSYmhuZGZqb3I2MVBoMTdaam9YRjB3a1hkWXVkNGtON3dLbU1SNVNtZjY1TE12SDk3RTRzT3ozYWx0cGZYUDVXR3k4STdteU9uNnJicnViRGFJYWU3Y2I0NEZWQXByRkxEa3ZVNGZUb3Y2eUVlazRETm1YWDkzaE9BcTl6WG1WZ0tlSkE5T3owcnNxeTRUN3dablZXYm1RQk85a3YzTmRaNjFCY0pJUDExN2ZT?oc=5",
       "trend_score": 9,
-      "fetched_at": "2026-11-28T19:00:53.430755+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051756+00:00"
     },
     {
       "series_number": "TREND-38",
-      "series_title": "Intelligence artificielle en santé. Futur de nos cerveaux",
-      "topic": "Intelligence artificielle en santé. Futur de nos cerveaux",
-      "question_phrase": "Intelligence artificielle en santé. Futur de nos cerveaux",
-      "angle": "Intelligence artificielle en santé. Futur de nos cerveaux",
-      "thumbnail_text": "Intelligence artificielle en santé. Futur de nos cerveaux",
-      "demand_note": "google_news_fr | 2026-11-24T08:00:00+00:00",
+      "series_title": "À Elliant, une rencontre autour de l’intelligence artificielle proposée aux agriculteurs",
+      "topic": "À Elliant, une rencontre autour de l’intelligence artificielle proposée aux agriculteurs",
+      "question_phrase": "À Elliant, une rencontre autour de l’intelligence artificielle proposée aux agriculteurs",
+      "angle": "À Elliant, une rencontre autour de l’intelligence artificielle proposée aux agriculteurs",
+      "thumbnail_text": "À Elliant, une rencontre autour de l’intelligence artificielle proposé",
+      "demand_note": "google_news_fr | 2026-12-01T14:29:00+00:00",
       "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUV4UEppS1dWOV9KZkw0M0F5RWFfM05uZFNJcGtzX0Jtekx4ZWZMdGNVNWEwV2MzSXhLb2hPakpUenpxTVZiSGUxT0NQakIyZjZORHN4cDVTcVQtZF9lb21uTzVFOUJjWGxqRUFYRWZtUnp0NnJUMW1CMU1vTy0zLVhCQUlKaDVILWk4WFVrQzcyaGRxZEdEOTZHcjNVcWNwS0ZuZ21NSFhmaGVMRDI2TzZR?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPN3FTc2ZTcTFWSVZBZzdkdnFhNXM0cW9sREMwejRaTWdmc1ZVMXBVYXd4TFZMbUJnbkYybktsSDM5emE3dW96VnFEQnRzNGY0d181RDQydW9OOHJGcWZXeTBvX1FnaHFYdUZYOEs4SmR6Vlozc1kyYWVDRWpEZ0tzdzBXTWpUNHh0SkMwMUV0SUgwdUNjMzR4SGpvLTZLM1A2b2p4MS1ETnZIWnpvRlEyRktIWXNPOTlVMlNGUmdDVEU4ZTMxRnBkNXVGajlFSmxrbVJWbTAzQnBCRmpCQ0FyZlBYSUxjdUFrVWZQYVQ3dWZvTEJ6Nl9OUmgtVGtPTmVDdkRWdg?oc=5",
       "trend_score": 7,
-      "fetched_at": "2026-11-28T19:00:53.430773+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051784+00:00"
     },
     {
       "series_number": "TREND-39",
-      "series_title": "Écran 144 Hz, Core i5",
-      "topic": "Écran 144 Hz, Core i5",
-      "question_phrase": "Écran 144 Hz, Core i5",
-      "angle": "Écran 144 Hz, Core i5",
-      "thumbnail_text": "Écran 144 Hz, Core i5",
-      "demand_note": "futura_sciences | 2026-11-27T14:30:05+00:00",
-      "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/conso/bons-plans/guides-pc-tablettes-ecran-144-hz-core-i5-14500hx-rtx-3050-pc-portable-gamer-hp-victus-15-offre-400-reduction-black-friday-11999/#xtor%3DRSS-8",
+      "series_title": "Utiliser l’Intelligence Artificielle IA pour attirer des jeunes à la campagne",
+      "topic": "Utiliser l’Intelligence Artificielle IA pour attirer des jeunes à la campagne",
+      "question_phrase": "Utiliser l’Intelligence Artificielle IA pour attirer des jeunes à la campagne",
+      "angle": "Utiliser l’Intelligence Artificielle IA pour attirer des jeunes à la campagne",
+      "thumbnail_text": "Utiliser l’Intelligence Artificielle IA pour attirer des jeunes à la c",
+      "demand_note": "google_news_fr | 2026-12-01T18:29:17+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWk1vM2hRTzBPWUZ4YkROU0NmVkt6aDhpSVNIZTlDZnhYOGEzUnNoZ0tFRWhfMjFieTAxdXhoT29zODlZYnkzZU9JeTMyLTRtdFFjSWZrYm5ORXBPNG5DV3lvOVo2SWNsaUtLbmYxek1PNFAyYzJNZjJEREk4UWw4elFybEppaFdkUEhfQlZiQ1k1aE5aZkN2cm05ZXo1SXFJY0J2NnNDVlp4TEliYXJJ?oc=5",
       "trend_score": 7,
-      "fetched_at": "2026-11-28T19:00:53.430786+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051808+00:00"
     },
     {
       "series_number": "TREND-40",
-      "series_title": "Écran Liquid Retina 11 pouces, puce A16 Bionic et 128 Go",
-      "topic": "Écran Liquid Retina 11 pouces, puce A16 Bionic et 128 Go",
-      "question_phrase": "Écran Liquid Retina 11 pouces, puce A16 Bionic et 128 Go",
-      "angle": "Écran Liquid Retina 11 pouces, puce A16 Bionic et 128 Go",
-      "thumbnail_text": "Écran Liquid Retina 11 pouces, puce A16 Bionic et 128 Go",
-      "demand_note": "futura_sciences | 2026-11-27T14:15:05+00:00",
-      "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/conso/bons-plans/guides-pc-tablettes-ecran-liquid-retina-11-pouces-puce-a16-bionic-128-go-apple-ipad-2025-affiche-240-remise-chez-carrefour-12001/#xtor%3DRSS-8",
+      "series_title": "À Ornans, la mairie bannit l'intelligence artificielle de sa communication et invite les a",
+      "topic": "À Ornans, la mairie bannit l'intelligence artificielle de sa communication et invite les associations à faire de même",
+      "question_phrase": "À Ornans, la mairie bannit l'intelligence artificielle de sa communication et invite les associations à faire de même",
+      "angle": "À Ornans, la mairie bannit l'intelligence artificielle de sa communication et invite les associations à faire de même",
+      "thumbnail_text": "À Ornans, la mairie bannit l'intelligence artificielle de sa communica",
+      "demand_note": "google_news_fr | 2026-12-01T06:32:30+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTmI1TWdkbGNxOHgzNUJVRzFtMUlGZTVjbTJJQy1NMHAxQ1FZa1RNYkVRQmRxelYxSmhqdVF2U25PN0hIbDVURGE1Z1ZZV0xXNGUtRlZKUm16b1Y3ZjBSRGNvMVg3YUJQMS1CMzI3LWRXYmVxNTNkekY1WG1WSzdzZXgzRkl0N253WVFzQ3BlX1VpOXZYenh1aWFpYnBxMnowNTcyN0F5aFhRMHc3OUhJVVZaX1V2Ung0cVJrazBIMnctQlZxckM3RTlVQUNtUG0weVVDc2lDY1pJb01NNlRsOXdRV2xtVkxkdDd2bjlFd3VMSlVsLWtsNzg4bXN2RjdKUE91Z3IwVUpibzg?oc=5",
       "trend_score": 7,
-      "fetched_at": "2026-11-28T19:00:53.430803+00:00"
+      "fetched_at": "2026-12-02T09:14:39.051835+00:00"
     }
   ],
   "source_errors": [],
-  "filtered_at": "2026-11-28T19:00:53.514377+00:00"
+  "filtered_at": "2026-12-02T09:14:39.137577+00:00"
 }

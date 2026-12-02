@@ -991,10 +991,22 @@
       "status": "uploaded",
       "url": "https://youtu.be/AQcp9N-vqKU",
       "tempo": "MYSTERY_BUILD"
+    },
+    {
+      "cycle": 78,
+      "timestamp": "2026-12-02T09:16:03.196801+00:00",
+      "title": "Pourquoi ton cerveau réagit comme ça ?",
+      "topic": "La drogue du XXIᵉ siècle? Le « scrolling », ce mécanisme conçu pour capter l’attention sur les réseaux sociaux",
+      "duration": 20.001,
+      "hook_score": 100,
+      "quality_score": 90,
+      "status": "uploaded",
+      "url": "https://youtu.be/HYQT9uPpzHA",
+      "tempo": "MYSTERY_BUILD"
     }
   ],
-  "total_cycles": 77,
-  "last_cycle_at": "2026-11-28T19:02:09.062837+00:00",
+  "total_cycles": 78,
+  "last_cycle_at": "2026-12-02T09:16:03.196830+00:00",
   "reference_hooks": [
     "Ton téléphone vibre dans le vide ?",
     "Pourquoi oublie-t-on nos rêves ?",
