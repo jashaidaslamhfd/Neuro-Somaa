@@ -1,6 +1,6 @@
 {
   "source": "Evergreen science bank + Google Trends France + French science RSS (filtered)",
-  "mined_at": "2026-12-02T09:14:39.051048+00:00",
+  "mined_at": "2026-12-03T13:39:09.002415+00:00",
   "topics": [
     {
       "series_number": "TREND-1",
@@ -13,7 +13,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 25,
-      "fetched_at": "2026-12-02T09:14:39.051075+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002451+00:00"
     },
     {
       "series_number": "TREND-3",
@@ -26,7 +26,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-02T09:14:39.051109+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002481+00:00"
     },
     {
       "series_number": "TREND-4",
@@ -39,7 +39,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-02T09:14:39.051126+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002495+00:00"
     },
     {
       "series_number": "TREND-5",
@@ -52,7 +52,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-02T09:14:39.051145+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002512+00:00"
     },
     {
       "series_number": "TREND-6",
@@ -65,7 +65,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-02T09:14:39.051164+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002528+00:00"
     },
     {
       "series_number": "TREND-7",
@@ -78,7 +78,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-02T09:14:39.051181+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002542+00:00"
     },
     {
       "series_number": "TREND-9",
@@ -91,7 +91,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-02T09:14:39.051214+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002572+00:00"
     },
     {
       "series_number": "TREND-10",
@@ -104,7 +104,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051231+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002586+00:00"
     },
     {
       "series_number": "TREND-11",
@@ -117,7 +117,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051246+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002599+00:00"
     },
     {
       "series_number": "TREND-12",
@@ -130,7 +130,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051261+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002613+00:00"
     },
     {
       "series_number": "TREND-13",
@@ -143,7 +143,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051279+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002628+00:00"
     },
     {
       "series_number": "TREND-15",
@@ -156,7 +156,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051309+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002655+00:00"
     },
     {
       "series_number": "TREND-16",
@@ -169,7 +169,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051326+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002669+00:00"
     },
     {
       "series_number": "TREND-17",
@@ -182,7 +182,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051345+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002686+00:00"
     },
     {
       "series_number": "TREND-18",
@@ -195,7 +195,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051367+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002704+00:00"
     },
     {
       "series_number": "TREND-19",
@@ -208,7 +208,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051383+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002718+00:00"
     },
     {
       "series_number": "TREND-20",
@@ -221,7 +221,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051402+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002734+00:00"
     },
     {
       "series_number": "TREND-21",
@@ -234,7 +234,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051419+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002749+00:00"
     },
     {
       "series_number": "TREND-22",
@@ -247,7 +247,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051437+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002765+00:00"
     },
     {
       "series_number": "TREND-24",
@@ -260,23 +260,62 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-02T09:14:39.051473+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002795+00:00"
     },
     {
       "series_number": "TREND-33",
-      "series_title": "La drogue du XXIᵉ siècle ? Le « scrolling », ce mécanisme conçu pour capter l’attention su",
-      "topic": "La drogue du XXIᵉ siècle ? Le « scrolling », ce mécanisme conçu pour capter l’attention sur les réseaux sociaux",
-      "question_phrase": "La drogue du XXIᵉ siècle ? Le « scrolling », ce mécanisme conçu pour capter l’attention sur les réseaux sociaux",
-      "angle": "La drogue du XXIᵉ siècle ? Le « scrolling », ce mécanisme conçu pour capter l’attention sur les réseaux sociaux",
-      "thumbnail_text": "La drogue du XXIᵉ siècle ? Le « scrolling », ce mécanisme conçu pour c",
-      "demand_note": "google_news_fr | 2026-12-02T07:26:28+00:00",
+      "series_title": "Vous publiez des images IA sur Instagram ? Attention à cocher la bonne case",
+      "topic": "Vous publiez des images IA sur Instagram ? Attention à cocher la bonne case",
+      "question_phrase": "Vous publiez des images IA sur Instagram ? Attention à cocher la bonne case",
+      "angle": "Vous publiez des images IA sur Instagram ? Attention à cocher la bonne case",
+      "thumbnail_text": "Vous publiez des images IA sur Instagram ? Attention à cocher la bonne",
+      "demand_note": "google_news_fr | 2026-12-03T06:58:34+00:00",
       "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOcGt5X1JIVTB3ZVBSYk1Zakwzbkl4SzRBSEtsM3ZvVFVtVHdCaFVIVWZoNWRkZjV2YV9HSWRtV1BwSEdTbVcxdXhFa2RQLTRQNlZxMzJBTno4SWF0OXBDdU5ZcV9kMS0yaV83dm0tNFowNnVJVE9raWRFR3RKSFd3WVZteGYzazhySDdsQ1dGQkExWUFJb3hpdWVlaDdYTFNPeTRPVGFlbEFwVldUMGtPNGRiNllOcVlFTE5kZFlacER1VTRNRlpEWllsa3d4RHo4U2g2b2RObExwVlMyelNvV3V0QVNhdXU4Z3ZCaWJhTzRlRF9zc2hnczk2SnpSbzVTb3pDVGc2RUhVeFdHYzdyQXlFZjRqaHhLNnc?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONGxhVmRmazJpSWUtN2NSZkd3VnEwVGd5UGdfY1dkaGg2dmpKMTRENW1mTGl2c3lZWGptcG0yODhHdS02WWJkM1pCaEVmWmg0UXFkcDkwNTVLWHlYU0dCR1A1Um42ZHRQTUFmbURwNmNNQUJzVmUyUWZfMVBVeER0aW1OcE90LVlWR0puX2RSd3I5SVMwUG1LZXlFS1pnc3FZb2hrQXlGd2lDeWhUVTF3SHpFWDAwQQ?oc=5",
       "trend_score": 11,
-      "fetched_at": "2026-12-02T09:14:39.051642+00:00"
+      "fetched_at": "2026-12-03T13:39:09.002925+00:00"
     },
     {
       "series_number": "TREND-34",
+      "series_title": "Le géant de l'intelligence artificielle OpenAI commercialise l'assistant à tout faire \"Dot",
+      "topic": "Le géant de l'intelligence artificielle OpenAI commercialise l'assistant à tout faire \"Dots\" sur le marché européen",
+      "question_phrase": "Le géant de l'intelligence artificielle OpenAI commercialise l'assistant à tout faire \"Dots\" sur le marché européen",
+      "angle": "Le géant de l'intelligence artificielle OpenAI commercialise l'assistant à tout faire \"Dots\" sur le marché européen",
+      "thumbnail_text": "Le géant de l'intelligence artificielle OpenAI commercialise l'assista",
+      "demand_note": "google_news_fr | 2026-12-03T13:37:05+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNc2dqZ1NhRGVWSDYzcHRwSzdqOHV4cm9kV0tmeFBFdGl1TkxhWnpfZ0lFQnBsZUxzM3I4eWdKeDcybmhMUF9Ja3hyTmo5SDNPNmpFcVNYZTdzRjd0YXFRZk16RGd2X214REVvR2RZUXJYbnVPRXpCUDdKemJQQnJ6T1lrc0JIMkM0QU54bTN2MjlwSFpFMm5oZW1na3R6MGtyWGVVMF9hbWhBS0NUSVcydS16SExhY3RaS2ktWm9ZbFpyLXh3SHdyUzZUZU15aW1kbkI3UHNqYklkbHVxaHBIRklpNEdZbnJOc3p0ODlocEMtbk9kdEk1TU0xajhnNDlp?oc=5",
+      "trend_score": 9,
+      "fetched_at": "2026-12-03T13:39:09.002948+00:00"
+    },
+    {
+      "series_number": "TREND-35",
+      "series_title": "Oncopeptides conclut un partenariat de recherche fondé sur l’intelligence artificielle ave",
+      "topic": "Oncopeptides conclut un partenariat de recherche fondé sur l’intelligence artificielle avec Mavatar",
+      "question_phrase": "Oncopeptides conclut un partenariat de recherche fondé sur l’intelligence artificielle avec Mavatar",
+      "angle": "Oncopeptides conclut un partenariat de recherche fondé sur l’intelligence artificielle avec Mavatar",
+      "thumbnail_text": "Oncopeptides conclut un partenariat de recherche fondé sur l’intellige",
+      "demand_note": "google_news_fr | 2026-12-03T08:10:27+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNGg0bHEtaTlicnBEQ3prcS1iMXdGOVByXzBXb2k3cW03akNBZnRDcTNrT1M4UU1ETk5nSTVuazhQcmpGVHE2NWoxNWpja2k3Ny1naGFWa2RnVk5FUUJmLWR1SWdoWlQwd2dwOGIzSmNBVmtJRUNUY2ZHZ1g3dXNUbmdpdGdXOV9GcVJ3UnN2QV9yX3VKN0NjNmFPSXY0YjJESmkxekkwRVpCelhpMFphYmo1V2RpUzBUazRfNFlVekg2XzNsUXdXS1UyMGtDSlVxLUpvblEwTUw5STVRZ19zMERVU184THM3RWt3eUNB?oc=5",
+      "trend_score": 9,
+      "fetched_at": "2026-12-03T13:39:09.002973+00:00"
+    },
+    {
+      "series_number": "TREND-36",
+      "series_title": "Intelligence artificielle et quantique. La bataille mondiale pour le contrôle des secrets",
+      "topic": "Intelligence artificielle et quantique. La bataille mondiale pour le contrôle des secrets",
+      "question_phrase": "Intelligence artificielle et quantique. La bataille mondiale pour le contrôle des secrets",
+      "angle": "Intelligence artificielle et quantique. La bataille mondiale pour le contrôle des secrets",
+      "thumbnail_text": "Intelligence artificielle et quantique. La bataille mondiale pour le c",
+      "demand_note": "google_news_fr | 2026-12-03T05:30:18+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWEtIOGxiaFE3TmxUVDZyT0FhWk9EY1hiYU9IOC1DeGZvcU1Xa3R2LWxsLU9PVnk5QmpDUnRvNV9Wa19TbmlaU2dMTVA3ZEJoQjJtNE1wSEpUNW9lUVpDcTkwQ29fQ0xLOUhjSWZYblppYm1UQnRDTmhzYkoxbjJuUGItbGVydVMxZ2pfQXEtRUd0SVJnMDNDQ2YwSUdfZEJ0OVA3NnlBTXpKODlPTUJhckN0TQ?oc=5",
+      "trend_score": 9,
+      "fetched_at": "2026-12-03T13:39:09.002993+00:00"
+    },
+    {
+      "series_number": "TREND-37",
       "series_title": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’avis de six journali",
       "topic": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’avis de six journalistes spécialisés",
       "question_phrase": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’avis de six journalistes spécialisés",
@@ -286,87 +325,48 @@
       "source": "google_news_fr",
       "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZl8tQmlIV20ydE83eXIwMGVOb3RUbnZMNmhpTkZVajE2c1lEVTlyZDlKSE9HcEYwaDZEck1zN3Zwdk0tT2p2dk5UakVvS2RxdTluaVlOVGQyZzZyd1phR3h2MEk5Q0xwOENfc1h2elRrZFNGeTZrSTJNUHVtWTBJV283LXlVcWF0ZDJlVzBtWHQ0Q0RXT05HN1NhaDQ1Zw?oc=5",
       "trend_score": 9,
-      "fetched_at": "2026-12-02T09:14:39.051670+00:00"
-    },
-    {
-      "series_number": "TREND-35",
-      "series_title": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l'intelligence ar",
-      "topic": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l'intelligence artificielle en orbite",
-      "question_phrase": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l'intelligence artificielle en orbite",
-      "angle": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l'intelligence artificielle en orbite",
-      "thumbnail_text": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine ",
-      "demand_note": "google_news_fr | 2026-12-02T06:31:35+00:00",
-      "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOaVA2Q29pU2g0LVVmNFNjYjMzUkVPMndJS1Z5MzJ4XzZDazlTTThhQi1KSGtOTVpSbkdlMHhnWVF5RS1kc3dhVVBUYjBUWW9RZkRLVGN0elJwSEp0aTk5dXN3NFZQWEMweGxHWGJVcVFrUFA3a0lENTFJSk5lM2xXRHkwdTlMei1VZ1VCaGRONHFqMTlLZEtSX1VnTmo2elM3X1EtOURwdUlVX1oxZ2NOdkhFRGt1Vi15aWZIY0JFUE9tbFhRek9BRnlYRm14VXBodjd2b3FqMk5Gb1l3b1AyVFhKdWFUQnJGbHdqY1p0X1dnRE91clJKZzNsZG9XVTZRUm9LcFFteFgtRG4tU2FVeExXOERKbGvSAZwCQVVfeXFMUDJwaG9tbUhYNndlNFlQeUZiVFJUck1jY3dzM3l1ZjdScDVvMXpReklrWUl2SnFhZi02WTRubVJVaW1OQjlORXNjbUI3NnZSMUoxb2JQdEhNTGhtOWxkOUhSZXpza3BvOFlLc1JNSzRwYzAtWWhaVXptdDZrQzE4S08wb2xacDZlblkwYVZ0dEtaR3JwY1ExeTdfMzBGNm9MUmpKbjNhYjlwWmk2eXhqb0picmF5OGUzMGtnZjVEZ0Z2X05YMWhnQ2ZDbldOa1JoNEgxV2xfM0RScGVXdDRGYjV5VkU1TnJ4cGhWUzZGR1h4UWdXTWFOSk1MRW1IWjlGYUkzOExrT0twenFGVTNTbzNGSU8wQXhfZVNZY1g?oc=5",
-      "trend_score": 9,
-      "fetched_at": "2026-12-02T09:14:39.051696+00:00"
-    },
-    {
-      "series_number": "TREND-36",
-      "series_title": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l’intelligence ar",
-      "topic": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l’intelligence artificielle orbitale",
-      "question_phrase": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l’intelligence artificielle orbitale",
-      "angle": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine de l’intelligence artificielle orbitale",
-      "thumbnail_text": "Thales Alenia Space et Cisco annoncent un partenariat dans le domaine ",
-      "demand_note": "google_news_fr | 2026-12-02T06:37:57+00:00",
-      "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV3JrR2g0eXM5MXR1Wi1UR1QtcV9POXBhQ2xZblFUU2ZyUkJfSHNZRkEyM2hITzJCZFNROU1PcjQwdVY3ZG1JSjJ3LUpZT0EwWEdSMzdUZWFsOHBrMF80Yk9KY2ZDQW0xVUwwU0F4aE1UTHNoeHpydlZ2eHNXRGhvLXdJUG42R1pRMXpTTnk3Rk83YTl6SGFyTzdxQWVyelFkSzBQUlZpVWpkLThNSTFlM3haLXl0bGYzRTktX0hoTXgwN3p4RGxJcW5ROUltYXlWdWtnWlVJNmtjWnRzeVZNM2ZLU0xCVnZrZWpMb2pwVHM1QQ?oc=5",
-      "trend_score": 9,
-      "fetched_at": "2026-12-02T09:14:39.051727+00:00"
-    },
-    {
-      "series_number": "TREND-37",
-      "series_title": "L’intelligence artificielle va‑t‑elle vraiment changer tous les métiers ? À Châteaubriant,",
-      "topic": "L’intelligence artificielle va‑t‑elle vraiment changer tous les métiers ? À Châteaubriant, des lycéens s’y préparent déjà",
-      "question_phrase": "L’intelligence artificielle va‑t‑elle vraiment changer tous les métiers ? À Châteaubriant, des lycéens s’y préparent déjà",
-      "angle": "L’intelligence artificielle va‑t‑elle vraiment changer tous les métiers ? À Châteaubriant, des lycéens s’y préparent déjà",
-      "thumbnail_text": "L’intelligence artificielle va‑t‑elle vraiment changer tous les métier",
-      "demand_note": "google_news_fr | 2026-11-30T19:05:05+00:00",
-      "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQNkpORzVlVl9Cd2RUS29lZ3k4WWpYME10ZUcxbml2WWZnZkpSOG1mUDc2dHMxOTZyQzExRERYWTk2YVJCYzV4YjJQeDQ5MzNyU2RtUldGd3JETzV2ejh2NjA5Mm9jUldwUHRYWDd2NlpYRWlhQnhCY2pVZEdNS2wwa0FRZ1dOT2VUazctTGtaejhSYmhuZGZqb3I2MVBoMTdaam9YRjB3a1hkWXVkNGtON3dLbU1SNVNtZjY1TE12SDk3RTRzT3ozYWx0cGZYUDVXR3k4STdteU9uNnJicnViRGFJYWU3Y2I0NEZWQXByRkxEa3ZVNGZUb3Y2eUVlazRETm1YWDkzaE9BcTl6WG1WZ0tlSkE5T3owcnNxeTRUN3dablZXYm1RQk85a3YzTmRaNjFCY0pJUDExN2ZT?oc=5",
-      "trend_score": 9,
-      "fetched_at": "2026-12-02T09:14:39.051756+00:00"
+      "fetched_at": "2026-12-03T13:39:09.003018+00:00"
     },
     {
       "series_number": "TREND-38",
-      "series_title": "À Elliant, une rencontre autour de l’intelligence artificielle proposée aux agriculteurs",
-      "topic": "À Elliant, une rencontre autour de l’intelligence artificielle proposée aux agriculteurs",
-      "question_phrase": "À Elliant, une rencontre autour de l’intelligence artificielle proposée aux agriculteurs",
-      "angle": "À Elliant, une rencontre autour de l’intelligence artificielle proposée aux agriculteurs",
-      "thumbnail_text": "À Elliant, une rencontre autour de l’intelligence artificielle proposé",
-      "demand_note": "google_news_fr | 2026-12-01T14:29:00+00:00",
-      "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPN3FTc2ZTcTFWSVZBZzdkdnFhNXM0cW9sREMwejRaTWdmc1ZVMXBVYXd4TFZMbUJnbkYybktsSDM5emE3dW96VnFEQnRzNGY0d181RDQydW9OOHJGcWZXeTBvX1FnaHFYdUZYOEs4SmR6Vlozc1kyYWVDRWpEZ0tzdzBXTWpUNHh0SkMwMUV0SUgwdUNjMzR4SGpvLTZLM1A2b2p4MS1ETnZIWnpvRlEyRktIWXNPOTlVMlNGUmdDVEU4ZTMxRnBkNXVGajlFSmxrbVJWbTAzQnBCRmpCQ0FyZlBYSUxjdUFrVWZQYVQ3dWZvTEJ6Nl9OUmgtVGtPTmVDdkRWdg?oc=5",
-      "trend_score": 7,
-      "fetched_at": "2026-12-02T09:14:39.051784+00:00"
+      "series_title": "Pas besoin de décodeur TV ? B&YOU propose sa fibre à 24,99 €/mois",
+      "topic": "Pas besoin de décodeur TV ? B&YOU propose sa fibre à 24,99 €/mois",
+      "question_phrase": "Pas besoin de décodeur TV ? B&YOU propose sa fibre à 24,99 €/mois",
+      "angle": "Pas besoin de décodeur TV ? B&YOU propose sa fibre à 24,99 €/mois",
+      "thumbnail_text": "Pas besoin de décodeur TV ? B&YOU propose sa fibre à 24,99 €/mois",
+      "demand_note": "futura_sciences | 2026-12-02T16:25:00+00:00",
+      "source": "futura_sciences",
+      "source_url": "https://www.futura-sciences.com/conso/bons-plans/guides-telecoms-pas-besoin-decodeur-tv-b-you-propose-fibre-2499-mois-12030/#xtor%3DRSS-8",
+      "trend_score": 9,
+      "fetched_at": "2026-12-03T13:39:09.003052+00:00"
     },
     {
       "series_number": "TREND-39",
-      "series_title": "Utiliser l’Intelligence Artificielle IA pour attirer des jeunes à la campagne",
-      "topic": "Utiliser l’Intelligence Artificielle IA pour attirer des jeunes à la campagne",
-      "question_phrase": "Utiliser l’Intelligence Artificielle IA pour attirer des jeunes à la campagne",
-      "angle": "Utiliser l’Intelligence Artificielle IA pour attirer des jeunes à la campagne",
-      "thumbnail_text": "Utiliser l’Intelligence Artificielle IA pour attirer des jeunes à la c",
-      "demand_note": "google_news_fr | 2026-12-01T18:29:17+00:00",
-      "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWk1vM2hRTzBPWUZ4YkROU0NmVkt6aDhpSVNIZTlDZnhYOGEzUnNoZ0tFRWhfMjFieTAxdXhoT29zODlZYnkzZU9JeTMyLTRtdFFjSWZrYm5ORXBPNG5DV3lvOVo2SWNsaUtLbmYxek1PNFAyYzJNZjJEREk4UWw4elFybEppaFdkUEhfQlZiQ1k1aE5aZkN2cm05ZXo1SXFJY0J2NnNDVlp4TEliYXJJ?oc=5",
-      "trend_score": 7,
-      "fetched_at": "2026-12-02T09:14:39.051808+00:00"
+      "series_title": "Au secours, mon cerveau vagabonde",
+      "topic": "Au secours, mon cerveau vagabonde",
+      "question_phrase": "Au secours, mon cerveau vagabonde",
+      "angle": "Au secours, mon cerveau vagabonde",
+      "thumbnail_text": "Au secours, mon cerveau vagabonde",
+      "demand_note": "inserm | 2026-12-03T09:43:01+00:00",
+      "source": "inserm",
+      "source_url": "https://www.inserm.fr/actualite/au-secours-mon-cerveau-vagabonde/",
+      "trend_score": 9,
+      "fetched_at": "2026-12-03T13:39:09.003065+00:00"
     },
     {
       "series_number": "TREND-40",
-      "series_title": "À Ornans, la mairie bannit l'intelligence artificielle de sa communication et invite les a",
-      "topic": "À Ornans, la mairie bannit l'intelligence artificielle de sa communication et invite les associations à faire de même",
-      "question_phrase": "À Ornans, la mairie bannit l'intelligence artificielle de sa communication et invite les associations à faire de même",
-      "angle": "À Ornans, la mairie bannit l'intelligence artificielle de sa communication et invite les associations à faire de même",
-      "thumbnail_text": "À Ornans, la mairie bannit l'intelligence artificielle de sa communica",
-      "demand_note": "google_news_fr | 2026-12-01T06:32:30+00:00",
+      "series_title": "Science, vérité et intelligence artificielle",
+      "topic": "Science, vérité et intelligence artificielle",
+      "question_phrase": "Science, vérité et intelligence artificielle",
+      "angle": "Science, vérité et intelligence artificielle",
+      "thumbnail_text": "Science, vérité et intelligence artificielle",
+      "demand_note": "google_news_fr | 2026-12-02T17:30:00+00:00",
       "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTmI1TWdkbGNxOHgzNUJVRzFtMUlGZTVjbTJJQy1NMHAxQ1FZa1RNYkVRQmRxelYxSmhqdVF2U25PN0hIbDVURGE1Z1ZZV0xXNGUtRlZKUm16b1Y3ZjBSRGNvMVg3YUJQMS1CMzI3LWRXYmVxNTNkekY1WG1WSzdzZXgzRkl0N253WVFzQ3BlX1VpOXZYenh1aWFpYnBxMnowNTcyN0F5aFhRMHc3OUhJVVZaX1V2Ung0cVJrazBIMnctQlZxckM3RTlVQUNtUG0weVVDc2lDY1pJb01NNlRsOXdRV2xtVkxkdDd2bjlFd3VMSlVsLWtsNzg4bXN2RjdKUE91Z3IwVUpibzg?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMjdKZFpSVXhvVUprVEQ1RUk0U1FfLUFOYkdYYTdoOUlxci1HTVpsYmcxNjJPRTQyelI4VTdQTWtkeC05N1FuSURtLWhUZzI4M21OYTF3eGEzWFBMV2d1LUdxTF9Yc2lxb1lQV21hUkE0MGVDMjIwTjFTYUJuN0xkelNyQVBUeEFvQ01WaTZDRDd2SWRKZkFHTEJsMDUtTHZUb25KRm5mMjlxa3F3ZUxmMmlGcklZM2VZWm9VQXNXWUtkSEdRVkM3dTJCWWNtOTdkMGkzNGh0Z3ZIVFE?oc=5",
       "trend_score": 7,
-      "fetched_at": "2026-12-02T09:14:39.051835+00:00"
+      "fetched_at": "2026-12-03T13:39:09.003079+00:00"
     }
   ],
   "source_errors": [],
-  "filtered_at": "2026-12-02T09:14:39.137577+00:00"
+  "filtered_at": "2026-12-03T13:39:09.082262+00:00"
 }

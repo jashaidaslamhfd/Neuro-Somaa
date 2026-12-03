@@ -1003,10 +1003,22 @@
       "status": "uploaded",
       "url": "https://youtu.be/HYQT9uPpzHA",
       "tempo": "MYSTERY_BUILD"
+    },
+    {
+      "cycle": 79,
+      "timestamp": "2026-12-03T13:40:31.325725+00:00",
+      "title": "Pourquoi ton cerveau Vous publiez des images IA sur ?",
+      "topic": "Vous publiez des images IA sur Instagram? Attention à cocher la bonne case",
+      "duration": 20.017,
+      "hook_score": 100,
+      "quality_score": 90,
+      "status": "uploaded",
+      "url": "https://youtu.be/fBCt0J3GvIQ",
+      "tempo": "MYSTERY_BUILD"
     }
   ],
-  "total_cycles": 78,
-  "last_cycle_at": "2026-12-02T09:16:03.196830+00:00",
+  "total_cycles": 79,
+  "last_cycle_at": "2026-12-03T13:40:31.325755+00:00",
   "reference_hooks": [
     "Ton téléphone vibre dans le vide ?",
     "Pourquoi oublie-t-on nos rêves ?",

@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-03T13:40:25.708130+00:00",
+  "topic": "Vous publiez des images IA sur Instagram? Attention à cocher la bonne case",
+  "title": "Pourquoi ton cerveau Vous publiez des images IA sur ?",
+  "duration": 20.017,
+  "hook_score": 100,
+  "quality_score": 90,
+  "growth_optimized": true,
+  "video_path": "output/neuro_somaa_fr.mp4",
+  "audio_segments": 8,
+  "clip_hashes": [
+    "d8efecd50fdd5fa08fa1dbb26da564115b0dfa371f97879fd075574c230b0aa6",
+    "4772ede0391777952bc06df9b4ee284423ad2eb4aafecb97e7afc39240a693cf",
+    "a0deb73f2d395b224f9c8a9b34c6f050b0ce53e21a0b42bdb4ba9d8b5a038a0c",
+    "7bde983bc4c9462946dfa96be52e2586d625cff6873782c09b99ff27c33fedb4",
+    "16a1fb3417cb7a96940f30368f6dfec456ed1e87c25b6830f5a87bdb38d9fa5c",
+    "984fb0a616c7e39f07af354885d6c60fe5fbb9b5ecee09985164b0efe0f38d02",
+    "f1a09be90c96f11953dafd79911d8b11bd6e0f14b3d5353b5488991c17d68602",
+    "0c325ed46ce37d53000fcd7abb56eea3d5e6c41d1eb8db293c461bd10df5653e"
+  ],
+  "visual_providers": [
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion"
+  ],
+  "thumbnail_path": "output/thumbnail.jpg",
+  "fingerprint": "6a3736dd5d2501a25c75302013a533deb5d859d1d1114cca24047c426d628e18",
+  "status": "uploaded",
+  "youtube_video_id": "fBCt0J3GvIQ",
+  "url": "https://youtu.be/fBCt0J3GvIQ",
+  "thumbnail_status": "uploaded"
+}
