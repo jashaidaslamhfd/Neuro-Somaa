@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-05T19:28:10.933158+00:00",
+  "topic": "500 milliards de téléphones",
+  "title": "500 milliards de téléphones ?",
+  "duration": 20.009,
+  "hook_score": 100,
+  "quality_score": 90,
+  "growth_optimized": true,
+  "video_path": "output/neuro_somaa_fr.mp4",
+  "audio_segments": 8,
+  "clip_hashes": [
+    "49806a59ed56eb6b91f5e9e574a780b24e1c3bcb3e30095a95b1d7bf52a7a8f8",
+    "aa2e238ef7fc7a70fd81ec01576774a03f1dc8a35fe6277e9f309ebecfc33db1",
+    "26169c374920f4b30118aff26c014bfdf2655174db595289114c587d6cf5144a",
+    "cdb7ed70c28072ea3cc6b8fd309f3fbfb6781ff9edc53a65630c44c30328d87d",
+    "cae46c7a3e7d62c92d54fe77e48509496eb3e8e2da80caefb018afd7d4301604",
+    "c0a68a35c85bccf8f8c9674fb64065ec803ce453cf5f217b16ac5253110d318e",
+    "6fb7abb1e186495fbcea0ec024f39a53b5ec3b21af01851f75a9183b6a7048db",
+    "a7f6d50ca0dd3ed39562d60502a3c9fa103336ac2b9d3aa7f942ca1426309e0f"
+  ],
+  "visual_providers": [
+    "ai_editorial",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion"
+  ],
+  "thumbnail_path": "output/thumbnail.jpg",
+  "fingerprint": "242d5d9d035cee35d3e6732bf4342096663d4475b0e7ca3b2cf5b305a144d459",
+  "status": "uploaded",
+  "youtube_video_id": "ID_jfsvRMu4",
+  "url": "https://youtu.be/ID_jfsvRMu4",
+  "thumbnail_status": "uploaded"
+}

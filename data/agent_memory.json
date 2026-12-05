@@ -1015,10 +1015,22 @@
       "status": "uploaded",
       "url": "https://youtu.be/fBCt0J3GvIQ",
       "tempo": "MYSTERY_BUILD"
+    },
+    {
+      "cycle": 80,
+      "timestamp": "2026-12-05T19:28:15.654741+00:00",
+      "title": "500 milliards de téléphones ?",
+      "topic": "500 milliards de téléphones",
+      "duration": 20.009,
+      "hook_score": 100,
+      "quality_score": 90,
+      "status": "uploaded",
+      "url": "https://youtu.be/ID_jfsvRMu4",
+      "tempo": "MYSTERY_BUILD"
     }
   ],
-  "total_cycles": 79,
-  "last_cycle_at": "2026-12-03T13:40:31.325755+00:00",
+  "total_cycles": 80,
+  "last_cycle_at": "2026-12-05T19:28:15.654769+00:00",
   "reference_hooks": [
     "Ton téléphone vibre dans le vide ?",
     "Pourquoi oublie-t-on nos rêves ?",
