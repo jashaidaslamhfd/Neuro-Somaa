@@ -1,6 +1,6 @@
 {
   "source": "Evergreen science bank + Google Trends France + French science RSS (filtered)",
-  "mined_at": "2026-12-05T19:25:54.532505+00:00",
+  "mined_at": "2026-12-15T08:49:18.798396+00:00",
   "topics": [
     {
       "series_number": "TREND-1",
@@ -13,7 +13,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 25,
-      "fetched_at": "2026-12-05T19:25:54.532532+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798419+00:00"
     },
     {
       "series_number": "TREND-3",
@@ -26,7 +26,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-05T19:25:54.532572+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798454+00:00"
     },
     {
       "series_number": "TREND-4",
@@ -39,7 +39,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-05T19:25:54.532591+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798471+00:00"
     },
     {
       "series_number": "TREND-5",
@@ -52,7 +52,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-05T19:25:54.532612+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798490+00:00"
     },
     {
       "series_number": "TREND-6",
@@ -65,7 +65,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-05T19:25:54.532634+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798509+00:00"
     },
     {
       "series_number": "TREND-7",
@@ -78,7 +78,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-05T19:25:54.532654+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798526+00:00"
     },
     {
       "series_number": "TREND-9",
@@ -91,7 +91,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-05T19:25:54.532696+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798560+00:00"
     },
     {
       "series_number": "TREND-10",
@@ -104,7 +104,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532715+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798577+00:00"
     },
     {
       "series_number": "TREND-11",
@@ -117,7 +117,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532733+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798592+00:00"
     },
     {
       "series_number": "TREND-12",
@@ -130,7 +130,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532751+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798608+00:00"
     },
     {
       "series_number": "TREND-13",
@@ -143,7 +143,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532771+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798625+00:00"
     },
     {
       "series_number": "TREND-15",
@@ -156,7 +156,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532806+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798655+00:00"
     },
     {
       "series_number": "TREND-16",
@@ -169,7 +169,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532825+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798672+00:00"
     },
     {
       "series_number": "TREND-17",
@@ -182,7 +182,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532846+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798690+00:00"
     },
     {
       "series_number": "TREND-18",
@@ -195,7 +195,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532868+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798710+00:00"
     },
     {
       "series_number": "TREND-19",
@@ -208,7 +208,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532887+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798727+00:00"
     },
     {
       "series_number": "TREND-20",
@@ -221,7 +221,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532908+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798745+00:00"
     },
     {
       "series_number": "TREND-21",
@@ -234,7 +234,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532928+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798764+00:00"
     },
     {
       "series_number": "TREND-22",
@@ -247,7 +247,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532949+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798782+00:00"
     },
     {
       "series_number": "TREND-24",
@@ -260,113 +260,113 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-05T19:25:54.532989+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798818+00:00"
     },
     {
       "series_number": "TREND-33",
-      "series_title": "500 milliards de téléphones",
-      "topic": "500 milliards de téléphones",
-      "question_phrase": "500 milliards de téléphones",
-      "angle": "500 milliards de téléphones",
-      "thumbnail_text": "500 milliards de téléphones",
-      "demand_note": "futura_sciences | 2026-12-05T07:00:00+00:00",
-      "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/planete/actualites/terre-500-milliards-telephones-cest-ce-pourrait-produire-lithium-decouvert-sous-ces-montagnes-g6r7-139881/#xtor%3DRSS-8",
+      "series_title": "Mazamet. L’intelligence artificielle au cœur d’une sensibilisation au collège",
+      "topic": "Mazamet. L’intelligence artificielle au cœur d’une sensibilisation au collège",
+      "question_phrase": "Mazamet. L’intelligence artificielle au cœur d’une sensibilisation au collège",
+      "angle": "Mazamet. L’intelligence artificielle au cœur d’une sensibilisation au collège",
+      "thumbnail_text": "Mazamet. L’intelligence artificielle au cœur d’une sensibilisation au ",
+      "demand_note": "google_news_fr | 2026-12-15T04:16:00+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbEZONk90ZzM5eFRyX1lYbVB6SmhReVVDeXdOc2dhcG9ybWNoU1FPWE9SQl9NbTZTQ3A0Vm5UbHZzeXV2OU1CbUNGNVR4Ry1Kd093RWlrWUR6TUNVYVR3WEEtVEJ6ck1JVEJ2bm01UlJBRFl0ejEzbmgwRHNVVGNOdTdWdXVYU05sX0RaUG00Q1NzRVo5aWEtejZ5VnBlM2g3cVFCOEp6djExdFg1bXBsQ21nVmNwdEE?oc=5",
       "trend_score": 12,
-      "fetched_at": "2026-12-05T19:25:54.533155+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798975+00:00"
     },
     {
       "series_number": "TREND-34",
-      "series_title": "Sécurité numérique et IA",
-      "topic": "Sécurité numérique et IA",
-      "question_phrase": "Sécurité numérique et IA",
-      "angle": "Sécurité numérique et IA",
-      "thumbnail_text": "Sécurité numérique et IA",
-      "demand_note": "google_news_fr | 2026-12-05T15:08:58+00:00",
-      "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNlBrbm5uWVVaM28tUC02TmJ4Q3ByS3hZZ1c2bnN0TXl3UXNPbi1KU1UyTGczVUdCZFBGWEV6ZkNmRjA3NmJQMloyTWpQZEhTNFNOb2tMMVZWY2F6ME1hckFzLUNDbkc0d0xjRkFubE1HcmRiWlVHRloybHFWLXhLZG44OXY1VnRzR1R1eXBuTkN3dHlUN1dhZTI2QVFQazdTUERwUEREQjlvcGlFS2U5YlJLbTg3SXlMMGNJVzN2MEYwdlJzSzcyNy00TWF3WVBwU0J6bmNB?oc=5",
+      "series_title": "Sommeil et magnésium",
+      "topic": "Sommeil et magnésium",
+      "question_phrase": "Sommeil et magnésium",
+      "angle": "Sommeil et magnésium",
+      "thumbnail_text": "Sommeil et magnésium",
+      "demand_note": "futura_sciences | 2026-12-15T04:23:58+00:00",
+      "source": "futura_sciences",
+      "source_url": "https://www.futura-sciences.com/sante/actualites/sommeil-sommeil-magnesium-cinq-aliments-tout-simples-integrer-diner-couvrir-vos-besoins-quotidiens-bien-dormir-140171/#xtor%3DRSS-8",
       "trend_score": 9,
-      "fetched_at": "2026-12-05T19:25:54.533171+00:00"
+      "fetched_at": "2026-12-15T08:49:18.798989+00:00"
     },
     {
       "series_number": "TREND-35",
-      "series_title": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’avis de six journali",
-      "topic": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’avis de six journalistes spécialisés",
-      "question_phrase": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’avis de six journalistes spécialisés",
-      "angle": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’avis de six journalistes spécialisés",
-      "thumbnail_text": "Comment mieux traiter l’intelligence artificielle dans les médias ? L’",
-      "demand_note": "google_news_fr | 2026-11-30T06:00:10+00:00",
+      "series_title": "L’intelligence artificielle pourrait surpasser les meilleurs cerveaux humains dès 2028, se",
+      "topic": "L’intelligence artificielle pourrait surpasser les meilleurs cerveaux humains dès 2028, selon Anthropic",
+      "question_phrase": "L’intelligence artificielle pourrait surpasser les meilleurs cerveaux humains dès 2028, selon Anthropic",
+      "angle": "L’intelligence artificielle pourrait surpasser les meilleurs cerveaux humains dès 2028, selon Anthropic",
+      "thumbnail_text": "L’intelligence artificielle pourrait surpasser les meilleurs cerveaux ",
+      "demand_note": "google_news_fr | 2026-12-11T02:14:15+00:00",
       "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZl8tQmlIV20ydE83eXIwMGVOb3RUbnZMNmhpTkZVajE2c1lEVTlyZDlKSE9HcEYwaDZEck1zN3Zwdk0tT2p2dk5UakVvS2RxdTluaVlOVGQyZzZyd1phR3h2MEk5Q0xwOENfc1h2elRrZFNGeTZrSTJNUHVtWTBJV283LXlVcWF0ZDJlVzBtWHQ0Q0RXT05HN1NhaDQ1Zw?oc=5",
-      "trend_score": 9,
-      "fetched_at": "2026-12-05T19:25:54.533205+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ3paVDZONmJVakNvbzIyM3NlVm5pd2lCb21reHJueWMweU9wQWVNeWFPUUxtQWo5Y2ptY2pjd0M5bngtQXZraE5mVVNnNzJyZ25xVTU3X2hiRzFGYWFVWmhQdDFtUENtYThpN1NZUkJxMkRKaWk2MXRONUF1eW1Genk1ZFNtc2czOHhYWjZlbTBEZlpESmZXQ28xSDVLS0NLNFJWbWJtRTl5OHcwMUl0emZudm9ORnVfT1JPZGxVR2pIRjZIUVJWUEFoYkZ1R2tzaEluYng4WmNTdnBBb1VEdzNWSDBndk92?oc=5",
+      "trend_score": 7,
+      "fetched_at": "2026-12-15T08:49:18.799017+00:00"
     },
     {
       "series_number": "TREND-36",
-      "series_title": "Science, vérité et intelligence artificielle",
-      "topic": "Science, vérité et intelligence artificielle",
-      "question_phrase": "Science, vérité et intelligence artificielle",
-      "angle": "Science, vérité et intelligence artificielle",
-      "thumbnail_text": "Science, vérité et intelligence artificielle",
-      "demand_note": "google_news_fr | 2026-12-02T17:30:00+00:00",
+      "series_title": "Intelligence artificielle en santé. Futur de nos cerveaux",
+      "topic": "Intelligence artificielle en santé. Futur de nos cerveaux",
+      "question_phrase": "Intelligence artificielle en santé. Futur de nos cerveaux",
+      "angle": "Intelligence artificielle en santé. Futur de nos cerveaux",
+      "thumbnail_text": "Intelligence artificielle en santé. Futur de nos cerveaux",
+      "demand_note": "google_news_fr | 2026-12-10T09:05:11+00:00",
       "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMjdKZFpSVXhvVUprVEQ1RUk0U1FfLUFOYkdYYTdoOUlxci1HTVpsYmcxNjJPRTQyelI4VTdQTWtkeC05N1FuSURtLWhUZzI4M21OYTF3eGEzWFBMV2d1LUdxTF9Yc2lxb1lQV21hUkE0MGVDMjIwTjFTYUJuN0xkelNyQVBUeEFvQ01WaTZDRDd2SWRKZkFHTEJsMDUtTHZUb25KRm5mMjlxa3F3ZUxmMmlGcklZM2VZWm9VQXNXWUtkSEdRVkM3dTJCWWNtOTdkMGkzNGh0Z3ZIVFE?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUV4UEppS1dWOV9KZkw0M0F5RWFfM05uZFNJcGtzX0Jtekx4ZWZMdGNVNWEwV2MzSXhLb2hPakpUenpxTVZiSGUxT0NQakIyZjZORHN4cDVTcVQtZF9lb21uTzVFOUJjWGxqRUFYRWZtUnp0NnJUMW1CMU1vTy0zLVhCQUlKaDVILWk4WFVrQzcyaGRxZEdEOTZHcjNVcWNwS0ZuZ21NSFhmaGVMRDI2TzZR?oc=5",
       "trend_score": 7,
-      "fetched_at": "2026-12-05T19:25:54.533224+00:00"
+      "fetched_at": "2026-12-15T08:49:18.799036+00:00"
     },
     {
       "series_number": "TREND-37",
-      "series_title": "L’intelligence artificielle, nouvelle fabrique des émotions",
-      "topic": "L’intelligence artificielle, nouvelle fabrique des émotions",
-      "question_phrase": "L’intelligence artificielle, nouvelle fabrique des émotions",
-      "angle": "L’intelligence artificielle, nouvelle fabrique des émotions",
-      "thumbnail_text": "L’intelligence artificielle, nouvelle fabrique des émotions",
-      "demand_note": "google_news_fr | 2026-12-04T13:33:13+00:00",
+      "series_title": "Attention à ces contenus générés par intelligence artificielle et liés à l’interpellation ",
+      "topic": "Attention à ces contenus générés par intelligence artificielle et liés à l’interpellation de Kodda Sall",
+      "question_phrase": "Attention à ces contenus générés par intelligence artificielle et liés à l’interpellation de Kodda Sall",
+      "angle": "Attention à ces contenus générés par intelligence artificielle et liés à l’interpellation de Kodda Sall",
+      "thumbnail_text": "Attention à ces contenus générés par intelligence artificielle et liés",
+      "demand_note": "google_news_fr | 2026-12-14T13:56:00+00:00",
       "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHNkN4YklNY3ZZeDRZblpGeW1QT253cS1Wd2M4X29vVjl6QzFvWlp2dmJOMkRCOE5Kdlk2ZlZDMzdSTU5Ma2FWem5hTWZqbWhsc3Q5RWhGWlNqdnFVVkNYR3RhQmdQOXBTa2lJVVJYZ3hhbl80N2txSVl4VklRQQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6X3FWbWFJN1pJRGszMkRGenhPRXdXZEoyMFFHNm9ydkVaYkN5cWJVc3VMeTR5V1hmQlkxbzY4aFgteDFQUWNIYm1rUDFtY0Raal9pMEpn?oc=5",
       "trend_score": 7,
-      "fetched_at": "2026-12-05T19:25:54.533251+00:00"
+      "fetched_at": "2026-12-15T08:49:18.799064+00:00"
     },
     {
       "series_number": "TREND-38",
-      "series_title": "Création de l’autorité de référence de l’intelligence artificielle et du numérique de l’Et",
-      "topic": "Création de l’autorité de référence de l’intelligence artificielle et du numérique de l’Etat",
-      "question_phrase": "Création de l’autorité de référence de l’intelligence artificielle et du numérique de l’Etat",
-      "angle": "Création de l’autorité de référence de l’intelligence artificielle et du numérique de l’Etat",
-      "thumbnail_text": "Création de l’autorité de référence de l’intelligence artificielle et ",
-      "demand_note": "google_news_fr | 2026-11-30T08:52:13+00:00",
+      "series_title": "Sciences. L'intelligence artificielle est",
+      "topic": "Sciences. L'intelligence artificielle est",
+      "question_phrase": "Sciences. L'intelligence artificielle est",
+      "angle": "Sciences. L'intelligence artificielle est",
+      "thumbnail_text": "Sciences. L'intelligence artificielle est",
+      "demand_note": "google_news_fr | 2026-12-14T17:45:00+00:00",
       "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdXl2RGVEM3JTTTU4SDZycjB0T3NpOGM3LVpmQnNxcTRhZDNZeUxKdVdUeWdaQ3dsUWZyNWtqZURyYmw5OGdRUXBpeEk3VHpzWWpjSm5FUTJxemhPZWFTT012SjhjcFJVRzdScVZhWldDeWRLXzkzQzdNbHdsZHFndUhtV3RsQkdxVEJyOVJHTWVXM1hGLWg5Unl5aEU4VzR3Yl8tRVBvNlYxeWZxdXJCXzhMUjR2TDRQeEVuWDJsR2hOR2JMSHVVUHV2alZnUGw4ZFh5QjZ5RHhxcE1oZjZqZGhjeFl2dXpmLW8xY285VGNuVURFVFk4aVlONGxpSFdyTHh2MHZGYkxNQWx1bm5JZ3pXWDAxdlZGcHYta3laTQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmotQUROWE9sLXk5YjVxSkRsbThXdHBJM0lRREt6SGZ0VU94dGRFNjN1bUdVZ3F5TmQtTjdMUVNZbkJvRWN1b01TbzFnWFBMdGd5c050aUMxYVdOOS1Cbm9vYktkZ3BoWFRJNHJYd3BVVFNGOUxKbWh2RllGaC1vZl95b1pYQlJqQjIwb19BRDdPbGp1Y1pZRTd4dDhDcjJCQ1JLSjdVeW1VUHNHTUtPNEdxbFI?oc=5",
       "trend_score": 7,
-      "fetched_at": "2026-12-05T19:25:54.533283+00:00"
+      "fetched_at": "2026-12-15T08:49:18.799081+00:00"
     },
     {
       "series_number": "TREND-39",
-      "series_title": "Un souffle de panique mondial entoure le chiffrement, menacé par l’essor fulgurant de l’in",
-      "topic": "Un souffle de panique mondial entoure le chiffrement, menacé par l’essor fulgurant de l’intelligence artificielle",
-      "question_phrase": "Un souffle de panique mondial entoure le chiffrement, menacé par l’essor fulgurant de l’intelligence artificielle",
-      "angle": "Un souffle de panique mondial entoure le chiffrement, menacé par l’essor fulgurant de l’intelligence artificielle",
-      "thumbnail_text": "Un souffle de panique mondial entoure le chiffrement, menacé par l’ess",
-      "demand_note": "google_news_fr | 2026-12-04T18:10:23+00:00",
+      "series_title": "La Floride rejoint les États enquêtant sur l’agent d’intelligence artificielle Muse de Met",
+      "topic": "La Floride rejoint les États enquêtant sur l’agent d’intelligence artificielle Muse de Meta pour des questions de confidentialité",
+      "question_phrase": "La Floride rejoint les États enquêtant sur l’agent d’intelligence artificielle Muse de Meta pour des questions de confidentialité",
+      "angle": "La Floride rejoint les États enquêtant sur l’agent d’intelligence artificielle Muse de Meta pour des questions de confidentialité",
+      "thumbnail_text": "La Floride rejoint les États enquêtant sur l’agent d’intelligence arti",
+      "demand_note": "google_news_fr | 2026-12-14T23:06:32+00:00",
       "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQnJDNW56Qk1TU3RLcUxrbGVDSFpMM0FqTE43N1RDN0cxUlRJSFhFWndiTFB4bXVNdkt5dXBYa1JBdFJNMGptMmp2WXc3WXRGcGpKSnF4OWZTeUJ5UEVHYjhTM18tbHhtcTJKTFAtNW9obFVrcE4xX293bWVIUFdEOFdnbzh3d2d3Y0dzeUtxT01QSnF6bjhFcDZqREFncUYweDFUR2R3WlA0NThobGtWTGR3LUFrRkdsVUdSTUZJbF9PaGRCOFl3RU55ajdrM29SNnU1bFgtYTQyNDVLdG1EekQ4enBFdUs1NXVEYm5Ic1QyTVRZMEdxcDduRQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUS0yU2xJU3RqM1FLUHNsc3oyc29fMlNDaEQxTHY4RTd0VHdySnVVNk1TTmtHUVdZYXVCYkl5YnhvcHVxRElnTTFJTFhGaFJKWUdJV1o5VlRkRFNPTXctbURfWF9lb2FuT3hWUUpyY1BkeDNjdWF2NFpQdl92V0c4RGUzOHlYY0ljeWxfekRpT0t2akNvQW9mV1pVUU5ULWptcnc2blVLRkJtUXVxR0xZdDI5WVlrbkZMQ0lZZ3lmSUtiUFBkUlVYVGg2X0N1bFVsMkVhdjEzLXZGQ21VeV9VY0NWZzRaLUdYNVdraw?oc=5",
       "trend_score": 7,
-      "fetched_at": "2026-12-05T19:25:54.533318+00:00"
+      "fetched_at": "2026-12-15T08:49:18.799113+00:00"
     },
     {
       "series_number": "TREND-40",
-      "series_title": "Intelligence artificielle, Bourse… Un nombre record de milliardaires dans le monde",
-      "topic": "Intelligence artificielle, Bourse… Un nombre record de milliardaires dans le monde",
-      "question_phrase": "Intelligence artificielle, Bourse… Un nombre record de milliardaires dans le monde",
-      "angle": "Intelligence artificielle, Bourse… Un nombre record de milliardaires dans le monde",
-      "thumbnail_text": "Intelligence artificielle, Bourse… Un nombre record de milliardaires d",
-      "demand_note": "google_news_fr | 2026-12-04T07:59:00+00:00",
-      "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTDU4OHNMLWlHMVVrdXdlSERpdHQzd2FzbmFCUU85SlZLZmpReVMzYk54U0JfYVlYeHBHSVZCOUpvV01vSGNRSl9ITlZ0RWZwR2tCaVhOaVJ3R2V4UVpDU3NGQWZNNmUzWGxXa2I2QVV4YkFja2FCejA5REp5TlZXa2RGTHVacngxSWxzS3FHZkpRU0lPLW9BN190VWtiOFpIMmRtTE1vMThJeTNqU0xZZWkwYng2TlNQMDdWZl9XUXpLX3JFeGdXV0RrY25sV3BxMUVUSXJaQWpkM0VoQVZxUkVXUFg3dVFVRlp2M3ZmQUlUM0M3YU1JdlJzOE1QRkZU?oc=5",
+      "series_title": "Une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial",
+      "topic": "Une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial",
+      "question_phrase": "Une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial",
+      "angle": "Une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial",
+      "thumbnail_text": "Une loupe cosmique révèle un couple record de trous noirs géants dans ",
+      "demand_note": "futura_sciences | 2026-12-14T20:03:43+00:00",
+      "source": "futura_sciences",
+      "source_url": "https://www.futura-sciences.com/sciences/actualites/trou-noir-loupe-cosmique-revele-couple-record-trous-noirs-geants-univers-primordial-140159/#xtor%3DRSS-8",
       "trend_score": 7,
-      "fetched_at": "2026-12-05T19:25:54.533348+00:00"
+      "fetched_at": "2026-12-15T08:49:18.799135+00:00"
     }
   ],
   "source_errors": [],
-  "filtered_at": "2026-12-05T19:25:54.633008+00:00"
+  "filtered_at": "2026-12-15T08:49:18.879783+00:00"
 }

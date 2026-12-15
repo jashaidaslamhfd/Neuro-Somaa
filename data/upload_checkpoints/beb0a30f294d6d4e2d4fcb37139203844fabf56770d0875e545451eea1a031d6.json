@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-15T08:50:39.422260+00:00",
+  "topic": "Sommeil et magnésium",
+  "title": "Sommeil et magnésium ?",
+  "duration": 20.018333,
+  "hook_score": 100,
+  "quality_score": 90,
+  "growth_optimized": true,
+  "video_path": "output/neuro_somaa_fr.mp4",
+  "audio_segments": 8,
+  "clip_hashes": [
+    "ea241e2f827a3b3115f98f984a998403d30a408ec25b3f28b8046f7eaa4a8e50",
+    "d4fbd6046ccfc16a978c57bf82adae2a7ebf2006796578ae7f29d12eb5c2afb9",
+    "3d7037391202b702b19fff313690e5710c612dc228e02e01ee580a606ab54583",
+    "f917f610fba80b5214fb685b2af4efe09b8d6f41595eb18bd9728ca2811049e2",
+    "3c6c10b5bb64bc1feb7ef67efe887e7cff85f9bd5f4cb7360bec9f565723fa51",
+    "3be1644044473a7e19f40b172d06df761aa5250ef3b5cee532efea877c5604c4",
+    "dcf1fdf6f2043ffc905b8f28b9edf22e6bafd8228aeac30ff0eb3d08e7a22557",
+    "5efe4b4c4cd5a55bc2355881ce11304e4d8b912ba62d886c33a9321baa15ac5b"
+  ],
+  "visual_providers": [
+    "ai_editorial",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion"
+  ],
+  "thumbnail_path": "output/thumbnail.jpg",
+  "fingerprint": "beb0a30f294d6d4e2d4fcb37139203844fabf56770d0875e545451eea1a031d6",
+  "status": "uploaded",
+  "youtube_video_id": "O5YLtOOIzDA",
+  "url": "https://youtu.be/O5YLtOOIzDA",
+  "thumbnail_status": "uploaded"
+}
