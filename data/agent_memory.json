@@ -1039,10 +1039,22 @@
       "status": "uploaded",
       "url": "https://youtu.be/O5YLtOOIzDA",
       "tempo": "MYSTERY_BUILD"
+    },
+    {
+      "cycle": 82,
+      "timestamp": "2026-12-15T11:38:19.320718+00:00",
+      "title": "Attention à ces contenus générés par intelligence ?",
+      "topic": "Attention à ces contenus générés par intelligence artificielle et liés à l’interpellation de Kodda Sall",
+      "duration": 23.016667,
+      "hook_score": 90,
+      "quality_score": 90,
+      "status": "uploaded",
+      "url": "https://youtu.be/GJcYbk2Y_Zc",
+      "tempo": "MYSTERY_BUILD"
     }
   ],
-  "total_cycles": 81,
-  "last_cycle_at": "2026-12-15T08:50:45.658437+00:00",
+  "total_cycles": 82,
+  "last_cycle_at": "2026-12-15T11:38:19.320753+00:00",
   "reference_hooks": [
     "Ton téléphone vibre dans le vide ?",
     "Pourquoi oublie-t-on nos rêves ?",

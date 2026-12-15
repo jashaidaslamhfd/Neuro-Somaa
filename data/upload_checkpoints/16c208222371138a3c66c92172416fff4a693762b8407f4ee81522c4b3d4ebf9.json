@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-15T11:38:15.144666+00:00",
+  "topic": "Attention à ces contenus générés par intelligence artificielle et liés à l’interpellation de Kodda Sall",
+  "title": "Attention à ces contenus générés par intelligence ?",
+  "duration": 23.016667,
+  "hook_score": 90,
+  "quality_score": 90,
+  "growth_optimized": true,
+  "video_path": "output/neuro_somaa_fr.mp4",
+  "audio_segments": 8,
+  "clip_hashes": [
+    "ef708eb79f44b0f2d3566d2705cf1d5146f1d1b32192aff0885f3da5cf609c6a",
+    "00c4fdce780a41df483d94d9c8d494636e5ebde5baa0b89d7421273db9ad03a3",
+    "ddf79d1eee9ef9d4840dd5fb7391b92d73d1e3184d40dd45f7a51b4b3ef5e4cb",
+    "84e96e78bc5c1a16481f8d2a2549545877a33535e52f7d5ccd2f0d154e74f2c4",
+    "dcbef06270d566d3aded6c603e128965bc36c8983ae6f0843a5c1bb092caeb7d",
+    "32aa084b9b22ccebc53d0731464d737c0aa5c62edc1d7b115ef4b7fe16b7cac4",
+    "bb31acdf483217e1fd5606db74d3346f619b0feb9ced4366540e4bb0510f8185",
+    "1d1b52e92575f174a22aaa6e5df5539da128b3a4b9282ce7a1151fe0ae4b0538"
+  ],
+  "visual_providers": [
+    "ai_editorial",
+    "pexels_clip",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion",
+    "procedural_motion"
+  ],
+  "thumbnail_path": "output/thumbnail.jpg",
+  "fingerprint": "16c208222371138a3c66c92172416fff4a693762b8407f4ee81522c4b3d4ebf9",
+  "status": "uploaded",
+  "youtube_video_id": "GJcYbk2Y_Zc",
+  "url": "https://youtu.be/GJcYbk2Y_Zc",
+  "thumbnail_status": "uploaded"
+}
