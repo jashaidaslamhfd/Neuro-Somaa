@@ -7514,5 +7514,44 @@
     "analytics_fetched_at": "2026-12-16T21:01:18.950288+00:00",
     "analytics_via": "data_api",
     "posted_at": "2026-12-15T13:53:33.988740+00:00"
+  },
+  {
+    "created_at": "2026-12-31T18:56:09.473280+00:00",
+    "topic": "Troubles de la mémoire",
+    "title": "Troubles de la mémoire ?",
+    "duration": 20.018333,
+    "hook_score": 100,
+    "quality_score": 90,
+    "growth_optimized": true,
+    "video_path": "output/neuro_somaa_fr.mp4",
+    "audio_segments": 8,
+    "clip_hashes": [
+      "7d34b89d918658d5e3cd658005284724def54c45e4cac1691009bbfa2cdf7999",
+      "6a82b401aef438941f62adb05a06b862c691a5557653d21f4c484235baeae589",
+      "6223e166751fc94d9709fc4e79d545a87c62176eca499e3ee5046a67684dc878",
+      "b0189f6ae05d976f3732f8cf0cbb4afe0e4804c7a2371f9fd035678a506c961f",
+      "861db6a511355e8f865ced00b78925f1834c093159225d483c5ad9bef416c347",
+      "d1bb80dc30787ccc601e95a4ea0c140c8f995be6a708a6d760ca2ebcbcd5e876",
+      "8fd7fbe4476b7a877e782d3244af487021a9acd5a4f27b4e197b171e1c6227a0",
+      "ddcdb4b607d16e964cc4f6157cc001d7ce8f03618a5a35e6db6d747bc03e6eec"
+    ],
+    "visual_providers": [
+      "ai_editorial",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion",
+      "procedural_motion"
+    ],
+    "thumbnail_path": "output/thumbnail.jpg",
+    "fingerprint": "7de5b971c3510d3108e3e4e24be1be86aa03b15bdfbcabfe6b4cbd3b3edb906f",
+    "status": "uploaded",
+    "youtube_video_id": "I3fRe1XM4Fs",
+    "url": "https://youtu.be/I3fRe1XM4Fs",
+    "thumbnail_status": "uploaded",
+    "facebook_success": false,
+    "facebook_note": "Dry run, render only, or Meta credentials not configured"
   }
 ]

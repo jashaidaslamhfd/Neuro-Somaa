@@ -1,6 +1,6 @@
 {
   "source": "Evergreen science bank + Google Trends France + French science RSS (filtered)",
-  "mined_at": "2026-12-15T08:49:18.798396+00:00",
+  "mined_at": "2026-12-31T18:55:04.574551+00:00",
   "topics": [
     {
       "series_number": "TREND-1",
@@ -13,7 +13,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 25,
-      "fetched_at": "2026-12-15T08:49:18.798419+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574577+00:00"
     },
     {
       "series_number": "TREND-3",
@@ -26,7 +26,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-15T08:49:18.798454+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574614+00:00"
     },
     {
       "series_number": "TREND-4",
@@ -39,7 +39,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-15T08:49:18.798471+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574632+00:00"
     },
     {
       "series_number": "TREND-5",
@@ -52,7 +52,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-15T08:49:18.798490+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574652+00:00"
     },
     {
       "series_number": "TREND-6",
@@ -65,7 +65,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-15T08:49:18.798509+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574672+00:00"
     },
     {
       "series_number": "TREND-7",
@@ -78,7 +78,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-15T08:49:18.798526+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574691+00:00"
     },
     {
       "series_number": "TREND-9",
@@ -91,7 +91,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 22,
-      "fetched_at": "2026-12-15T08:49:18.798560+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574728+00:00"
     },
     {
       "series_number": "TREND-10",
@@ -104,7 +104,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798577+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574746+00:00"
     },
     {
       "series_number": "TREND-11",
@@ -117,7 +117,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798592+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574763+00:00"
     },
     {
       "series_number": "TREND-12",
@@ -130,7 +130,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798608+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574780+00:00"
     },
     {
       "series_number": "TREND-13",
@@ -143,7 +143,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798625+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574798+00:00"
     },
     {
       "series_number": "TREND-15",
@@ -156,7 +156,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798655+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574831+00:00"
     },
     {
       "series_number": "TREND-16",
@@ -169,7 +169,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798672+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574849+00:00"
     },
     {
       "series_number": "TREND-17",
@@ -182,7 +182,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798690+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574867+00:00"
     },
     {
       "series_number": "TREND-18",
@@ -195,7 +195,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798710+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574888+00:00"
     },
     {
       "series_number": "TREND-19",
@@ -208,7 +208,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798727+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574906+00:00"
     },
     {
       "series_number": "TREND-20",
@@ -221,7 +221,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798745+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574925+00:00"
     },
     {
       "series_number": "TREND-21",
@@ -234,7 +234,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798764+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574943+00:00"
     },
     {
       "series_number": "TREND-22",
@@ -247,7 +247,7 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798782+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574962+00:00"
     },
     {
       "series_number": "TREND-24",
@@ -260,113 +260,113 @@
       "source": "evergreen_seed",
       "source_url": "",
       "trend_score": 19,
-      "fetched_at": "2026-12-15T08:49:18.798818+00:00"
+      "fetched_at": "2026-12-31T18:55:04.574999+00:00"
     },
     {
       "series_number": "TREND-33",
-      "series_title": "Mazamet. L’intelligence artificielle au cœur d’une sensibilisation au collège",
-      "topic": "Mazamet. L’intelligence artificielle au cœur d’une sensibilisation au collège",
-      "question_phrase": "Mazamet. L’intelligence artificielle au cœur d’une sensibilisation au collège",
-      "angle": "Mazamet. L’intelligence artificielle au cœur d’une sensibilisation au collège",
-      "thumbnail_text": "Mazamet. L’intelligence artificielle au cœur d’une sensibilisation au ",
-      "demand_note": "google_news_fr | 2026-12-15T04:16:00+00:00",
+      "series_title": "Avec Mimoria, Maxime Barboni utilise l'intelligence artificielle pour créer un jeu vidéo c",
+      "topic": "Avec Mimoria, Maxime Barboni utilise l'intelligence artificielle pour créer un jeu vidéo consacré à la Corse",
+      "question_phrase": "Avec Mimoria, Maxime Barboni utilise l'intelligence artificielle pour créer un jeu vidéo consacré à la Corse",
+      "angle": "Avec Mimoria, Maxime Barboni utilise l'intelligence artificielle pour créer un jeu vidéo consacré à la Corse",
+      "thumbnail_text": "Avec Mimoria, Maxime Barboni utilise l'intelligence artificielle pour ",
+      "demand_note": "google_news_fr | 2026-12-31T05:40:00+00:00",
       "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbEZONk90ZzM5eFRyX1lYbVB6SmhReVVDeXdOc2dhcG9ybWNoU1FPWE9SQl9NbTZTQ3A0Vm5UbHZzeXV2OU1CbUNGNVR4Ry1Kd093RWlrWUR6TUNVYVR3WEEtVEJ6ck1JVEJ2bm01UlJBRFl0ejEzbmgwRHNVVGNOdTdWdXVYU05sX0RaUG00Q1NzRVo5aWEtejZ5VnBlM2g3cVFCOEp6djExdFg1bXBsQ21nVmNwdEE?oc=5",
-      "trend_score": 12,
-      "fetched_at": "2026-12-15T08:49:18.798975+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOXzBMMUp3R3B5dXNBVFFCdmU1ZTBIMXVZUGU1OWpTYk0zZEsyaFZfUVhDRzh1Ynlxdkl1OTVHaW5VWjZQUG9jVEpfUFJTeHJHOHBDeE9yNWh1YVU3NjgzelFGMHFHVG1YTDJCNkpqMnpFUzFlTWVCZGxwbXJ2OTZtam8xNnZ0WnlSS2FrX1Y2eXRLSXNhNGtYQklkS0Z2dlN0ak9JLWFqc3h4TmFJczNDNElOQXUyZDR3MHk3SVo4U2k5YWVwbDZNeEFsNm14QnNtSm51MVNya2Z4RmdldHdDbE1WU0k5a0tZZ2wtQllhdWpnNmFFVGdmag?oc=5",
+      "trend_score": 9,
+      "fetched_at": "2026-12-31T18:55:04.575177+00:00"
     },
     {
       "series_number": "TREND-34",
-      "series_title": "Sommeil et magnésium",
-      "topic": "Sommeil et magnésium",
-      "question_phrase": "Sommeil et magnésium",
-      "angle": "Sommeil et magnésium",
-      "thumbnail_text": "Sommeil et magnésium",
-      "demand_note": "futura_sciences | 2026-12-15T04:23:58+00:00",
-      "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/sante/actualites/sommeil-sommeil-magnesium-cinq-aliments-tout-simples-integrer-diner-couvrir-vos-besoins-quotidiens-bien-dormir-140171/#xtor%3DRSS-8",
+      "series_title": "Ionos développe ses capacités en intelligence artificielle et renonce à l’appel d’offres d",
+      "topic": "Ionos développe ses capacités en intelligence artificielle et renonce à l’appel d’offres de l’UE pour les gigafactories d’IA",
+      "question_phrase": "Ionos développe ses capacités en intelligence artificielle et renonce à l’appel d’offres de l’UE pour les gigafactories d’IA",
+      "angle": "Ionos développe ses capacités en intelligence artificielle et renonce à l’appel d’offres de l’UE pour les gigafactories d’IA",
+      "thumbnail_text": "Ionos développe ses capacités en intelligence artificielle et renonce ",
+      "demand_note": "google_news_fr | 2026-12-31T07:13:06+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdzlxd1lIaFVuWHBraklmMllyT0EwVjB5NUZEWUY4UGRMUDNkc0N2T1cwR2gyQUl4cmtlVTYwQ3kyR0FrejEzeTlSdGFoVE10ZlRDdDc0ak1GNHRxaXJfUVhjbFpWbmZZNndtakU4Z0FDdHNvNjZZVGREUXdoemVXVXFYX3BXVTZVNkFCY2ptUHM4ci1heV9DN3RZRnlacjlZUHV5ZFhrd1ZvWmFDRzAwaS1kTFdPTHFjZEdxX0JsRFJ1LVpTLUZacTljTG0tZVVDQ3hyWkFOMzZ2VUw5UGVBamlrWW5pRXhMNUlrYXdB?oc=5",
       "trend_score": 9,
-      "fetched_at": "2026-12-15T08:49:18.798989+00:00"
+      "fetched_at": "2026-12-31T18:55:04.575214+00:00"
     },
     {
       "series_number": "TREND-35",
-      "series_title": "L’intelligence artificielle pourrait surpasser les meilleurs cerveaux humains dès 2028, se",
-      "topic": "L’intelligence artificielle pourrait surpasser les meilleurs cerveaux humains dès 2028, selon Anthropic",
-      "question_phrase": "L’intelligence artificielle pourrait surpasser les meilleurs cerveaux humains dès 2028, selon Anthropic",
-      "angle": "L’intelligence artificielle pourrait surpasser les meilleurs cerveaux humains dès 2028, selon Anthropic",
-      "thumbnail_text": "L’intelligence artificielle pourrait surpasser les meilleurs cerveaux ",
-      "demand_note": "google_news_fr | 2026-12-11T02:14:15+00:00",
+      "series_title": "Les humains, des « attardés » bientôt remplacés par l’IA ? Ces propos choc du patron de l’",
+      "topic": "Les humains, des « attardés » bientôt remplacés par l’IA ? Ces propos choc du patron de l’intelligence artificielle de Meta",
+      "question_phrase": "Les humains, des « attardés » bientôt remplacés par l’IA ? Ces propos choc du patron de l’intelligence artificielle de Meta",
+      "angle": "Les humains, des « attardés » bientôt remplacés par l’IA ? Ces propos choc du patron de l’intelligence artificielle de Meta",
+      "thumbnail_text": "Les humains, des « attardés » bientôt remplacés par l’IA ? Ces propos ",
+      "demand_note": "google_news_fr | 2026-12-30T08:31:00+00:00",
       "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ3paVDZONmJVakNvbzIyM3NlVm5pd2lCb21reHJueWMweU9wQWVNeWFPUUxtQWo5Y2ptY2pjd0M5bngtQXZraE5mVVNnNzJyZ25xVTU3X2hiRzFGYWFVWmhQdDFtUENtYThpN1NZUkJxMkRKaWk2MXRONUF1eW1Genk1ZFNtc2czOHhYWjZlbTBEZlpESmZXQ28xSDVLS0NLNFJWbWJtRTl5OHcwMUl0emZudm9ORnVfT1JPZGxVR2pIRjZIUVJWUEFoYkZ1R2tzaEluYng4WmNTdnBBb1VEdzNWSDBndk92?oc=5",
-      "trend_score": 7,
-      "fetched_at": "2026-12-15T08:49:18.799017+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVm1US2ZLdDMyeHJoc0lRUEZoam42QWpfekNWaUtJRU5PaUlRYUJFTk1JeDhnZjVHTG0zSmtKMVJaZDZ5azVDQXdZMjNTTW4tV3NkNEFTRTQyeGw3UTNqdHdtOGgxblROdTMzUVlEb0EyYmdEa3dUY3l0bU5rU0JJRTZKQUFMMFBtRTBYWDR5dy1GbGpmU1R3bjg2SmhCQlppVENiYmEzeG55eFBQUkZOdjNGT0NzZ3ZrUzh5S3hiX0dIT1MtaUVxbzRSVllpcjF0TlY1cVI3Z2dCTXU2OXdBMmJ5a25iTk03ZU13Vl8wM180ZUtua1FlZDgxd0N4VlJIcTlv?oc=5",
+      "trend_score": 9,
+      "fetched_at": "2026-12-31T18:55:04.575247+00:00"
     },
     {
       "series_number": "TREND-36",
-      "series_title": "Intelligence artificielle en santé. Futur de nos cerveaux",
-      "topic": "Intelligence artificielle en santé. Futur de nos cerveaux",
-      "question_phrase": "Intelligence artificielle en santé. Futur de nos cerveaux",
-      "angle": "Intelligence artificielle en santé. Futur de nos cerveaux",
-      "thumbnail_text": "Intelligence artificielle en santé. Futur de nos cerveaux",
-      "demand_note": "google_news_fr | 2026-12-10T09:05:11+00:00",
-      "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUV4UEppS1dWOV9KZkw0M0F5RWFfM05uZFNJcGtzX0Jtekx4ZWZMdGNVNWEwV2MzSXhLb2hPakpUenpxTVZiSGUxT0NQakIyZjZORHN4cDVTcVQtZF9lb21uTzVFOUJjWGxqRUFYRWZtUnp0NnJUMW1CMU1vTy0zLVhCQUlKaDVILWk4WFVrQzcyaGRxZEdEOTZHcjNVcWNwS0ZuZ21NSFhmaGVMRDI2TzZR?oc=5",
-      "trend_score": 7,
-      "fetched_at": "2026-12-15T08:49:18.799036+00:00"
+      "series_title": "Xiaomi Redmi Note 17 Pro",
+      "topic": "Xiaomi Redmi Note 17 Pro",
+      "question_phrase": "Xiaomi Redmi Note 17 Pro",
+      "angle": "Xiaomi Redmi Note 17 Pro",
+      "thumbnail_text": "Xiaomi Redmi Note 17 Pro",
+      "demand_note": "futura_sciences | 2026-12-31T14:00:00+00:00",
+      "source": "futura_sciences",
+      "source_url": "https://www.futura-sciences.com/conso/bons-plans/guides-smartphones-xiaomi-redmi-note-17-pro-plus-110-remise-saisir-ce-champion-autonomie-12246/#xtor%3DRSS-8",
+      "trend_score": 9,
+      "fetched_at": "2026-12-31T18:55:04.575261+00:00"
     },
     {
       "series_number": "TREND-37",
-      "series_title": "Attention à ces contenus générés par intelligence artificielle et liés à l’interpellation ",
-      "topic": "Attention à ces contenus générés par intelligence artificielle et liés à l’interpellation de Kodda Sall",
-      "question_phrase": "Attention à ces contenus générés par intelligence artificielle et liés à l’interpellation de Kodda Sall",
-      "angle": "Attention à ces contenus générés par intelligence artificielle et liés à l’interpellation de Kodda Sall",
-      "thumbnail_text": "Attention à ces contenus générés par intelligence artificielle et liés",
-      "demand_note": "google_news_fr | 2026-12-14T13:56:00+00:00",
-      "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6X3FWbWFJN1pJRGszMkRGenhPRXdXZEoyMFFHNm9ydkVaYkN5cWJVc3VMeTR5V1hmQlkxbzY4aFgteDFQUWNIYm1rUDFtY0Raal9pMEpn?oc=5",
-      "trend_score": 7,
-      "fetched_at": "2026-12-15T08:49:18.799064+00:00"
+      "series_title": "Après des décennies de fibre optique à cœur de verre, voici la « fibre à cœur creux » qui ",
+      "topic": "Après des décennies de fibre optique à cœur de verre, voici la « fibre à cœur creux » qui fait voyager la lumière dans l’air",
+      "question_phrase": "Après des décennies de fibre optique à cœur de verre, voici la « fibre à cœur creux » qui fait voyager la lumière dans l’air",
+      "angle": "Après des décennies de fibre optique à cœur de verre, voici la « fibre à cœur creux » qui fait voyager la lumière dans l’air",
+      "thumbnail_text": "Après des décennies de fibre optique à cœur de verre, voici la « fibre",
+      "demand_note": "futura_sciences | 2026-12-31T13:02:09+00:00",
+      "source": "futura_sciences",
+      "source_url": "https://www.futura-sciences.com/tech/actualites/fibre-optique-apres-decennies-fibre-optique-coeur-verre-voici-fibre-coeur-creux-fait-voyager-lumiere-air-140585/#xtor%3DRSS-8",
+      "trend_score": 9,
+      "fetched_at": "2026-12-31T18:55:04.575293+00:00"
     },
     {
       "series_number": "TREND-38",
-      "series_title": "Sciences. L'intelligence artificielle est",
-      "topic": "Sciences. L'intelligence artificielle est",
-      "question_phrase": "Sciences. L'intelligence artificielle est",
-      "angle": "Sciences. L'intelligence artificielle est",
-      "thumbnail_text": "Sciences. L'intelligence artificielle est",
-      "demand_note": "google_news_fr | 2026-12-14T17:45:00+00:00",
-      "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmotQUROWE9sLXk5YjVxSkRsbThXdHBJM0lRREt6SGZ0VU94dGRFNjN1bUdVZ3F5TmQtTjdMUVNZbkJvRWN1b01TbzFnWFBMdGd5c050aUMxYVdOOS1Cbm9vYktkZ3BoWFRJNHJYd3BVVFNGOUxKbWh2RllGaC1vZl95b1pYQlJqQjIwb19BRDdPbGp1Y1pZRTd4dDhDcjJCQ1JLSjdVeW1VUHNHTUtPNEdxbFI?oc=5",
-      "trend_score": 7,
-      "fetched_at": "2026-12-15T08:49:18.799081+00:00"
+      "series_title": "En 1964, un étudiant obtient l'autorisation d'abattre un pin sur une montagne du Nevada",
+      "topic": "En 1964, un étudiant obtient l'autorisation d'abattre un pin sur une montagne du Nevada",
+      "question_phrase": "En 1964, un étudiant obtient l'autorisation d'abattre un pin sur une montagne du Nevada",
+      "angle": "En 1964, un étudiant obtient l'autorisation d'abattre un pin sur une montagne du Nevada",
+      "thumbnail_text": "En 1964, un étudiant obtient l'autorisation d'abattre un pin sur une m",
+      "demand_note": "futura_sciences | 2026-12-31T10:27:07+00:00",
+      "source": "futura_sciences",
+      "source_url": "https://www.futura-sciences.com/sciences/actualites/sciences-1964-etudiant-obtient-autorisation-abattre-pin-montagne-nevada-il-compte-4-862-cernes-cetait-plus-vieil-arbre-connu-monde-prf21-140238/#xtor%3DRSS-8",
+      "trend_score": 9,
+      "fetched_at": "2026-12-31T18:55:04.575316+00:00"
     },
     {
       "series_number": "TREND-39",
-      "series_title": "La Floride rejoint les États enquêtant sur l’agent d’intelligence artificielle Muse de Met",
-      "topic": "La Floride rejoint les États enquêtant sur l’agent d’intelligence artificielle Muse de Meta pour des questions de confidentialité",
-      "question_phrase": "La Floride rejoint les États enquêtant sur l’agent d’intelligence artificielle Muse de Meta pour des questions de confidentialité",
-      "angle": "La Floride rejoint les États enquêtant sur l’agent d’intelligence artificielle Muse de Meta pour des questions de confidentialité",
-      "thumbnail_text": "La Floride rejoint les États enquêtant sur l’agent d’intelligence arti",
-      "demand_note": "google_news_fr | 2026-12-14T23:06:32+00:00",
-      "source": "google_news_fr",
-      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUS0yU2xJU3RqM1FLUHNsc3oyc29fMlNDaEQxTHY4RTd0VHdySnVVNk1TTmtHUVdZYXVCYkl5YnhvcHVxRElnTTFJTFhGaFJKWUdJV1o5VlRkRFNPTXctbURfWF9lb2FuT3hWUUpyY1BkeDNjdWF2NFpQdl92V0c4RGUzOHlYY0ljeWxfekRpT0t2akNvQW9mV1pVUU5ULWptcnc2blVLRkJtUXVxR0xZdDI5WVlrbkZMQ0lZZ3lmSUtiUFBkUlVYVGg2X0N1bFVsMkVhdjEzLXZGQ21VeV9VY0NWZzRaLUdYNVdraw?oc=5",
-      "trend_score": 7,
-      "fetched_at": "2026-12-15T08:49:18.799113+00:00"
+      "series_title": "Troubles de la mémoire",
+      "topic": "Troubles de la mémoire",
+      "question_phrase": "Troubles de la mémoire",
+      "angle": "Troubles de la mémoire",
+      "thumbnail_text": "Troubles de la mémoire",
+      "demand_note": "futura_sciences | 2026-12-31T07:08:10+00:00",
+      "source": "futura_sciences",
+      "source_url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-troubles-memoire-simple-prise-sang-pourrait-changer-diagnostic-maladie-alzheimer-140597/#xtor%3DRSS-8",
+      "trend_score": 9,
+      "fetched_at": "2026-12-31T18:55:04.575330+00:00"
     },
     {
       "series_number": "TREND-40",
-      "series_title": "Une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial",
-      "topic": "Une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial",
-      "question_phrase": "Une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial",
-      "angle": "Une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial",
-      "thumbnail_text": "Une loupe cosmique révèle un couple record de trous noirs géants dans ",
-      "demand_note": "futura_sciences | 2026-12-14T20:03:43+00:00",
-      "source": "futura_sciences",
-      "source_url": "https://www.futura-sciences.com/sciences/actualites/trou-noir-loupe-cosmique-revele-couple-record-trous-noirs-geants-univers-primordial-140159/#xtor%3DRSS-8",
-      "trend_score": 7,
-      "fetched_at": "2026-12-15T08:49:18.799135+00:00"
+      "series_title": "La chanteuse namuroise Astrid explique comment l'intelligence artificielle facilite son tr",
+      "topic": "La chanteuse namuroise Astrid explique comment l'intelligence artificielle facilite son travail",
+      "question_phrase": "La chanteuse namuroise Astrid explique comment l'intelligence artificielle facilite son travail",
+      "angle": "La chanteuse namuroise Astrid explique comment l'intelligence artificielle facilite son travail",
+      "thumbnail_text": "La chanteuse namuroise Astrid explique comment l'intelligence artifici",
+      "demand_note": "google_news_fr | 2026-12-31T18:04:00+00:00",
+      "source": "google_news_fr",
+      "source_url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxObkNzY295OENmYjdkMHM2Nm1FN2FWZUZlX3BCdWZ4cWRLY3lZRjlwRDlMMGhWZTBRZGVycTJ0VUNlZXRuQklJMF9OLVg5WjdhRjI0Xy1TT0FfOWE4akJENkFXUzM3eEVCV0Jod0NNZDlRbnRiMDRlUC1WSER3VTBPZTR0alEwVk5TQUp0ZUtHVkdjU3ZDR19VRHhkZ1NnOWhrZVVSVm4xYzdxOWhVQUJwUUdaNFpPc3ZnWE14dVFBMTZiejMxYlVUcEppTGZfR0RFNVJpc0dxd1V1TTZFWkpOWmVPcERsbGdCTC14X0JWSFJKZmNUVjV5LWtqMUhUME5hUnRib3htQmFxSnBpSnI4ZGV3UzZMVWF4a2hSTkVjdG8zUEN3MlJmcTZvbWdidWlsaUtIYmdfTQ?oc=5",
+      "trend_score": 8,
+      "fetched_at": "2026-12-31T18:55:04.575362+00:00"
     }
   ],
   "source_errors": [],
-  "filtered_at": "2026-12-15T11:37:05.534547+00:00"
+  "filtered_at": "2026-12-31T18:55:04.872447+00:00"
 }
